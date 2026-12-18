@@ -10,7 +10,7 @@
 
 <p>
   <a href="mailto:join@singularityx.tech?subject=%5BJoin%20SingularityX%5D"><img alt="申请加入" src="https://img.shields.io/badge/申请-加入组织-7C3AED?style=for-the-badge" /></a>
-  <a href="challenge-board/README.zh-CN.md"><img alt="查看挑战" src="https://img.shields.io/badge/查看-公开挑战-0A66C2?style=for-the-badge" /></a>
+  <a href="challenge-board/README.zh-CN.md"><img alt="查看挑战存档" src="https://img.shields.io/badge/查看-挑战存档-0A66C2?style=for-the-badge" /></a>
   <a href="challenge-board/results/SX-CH-001-results.zh-CN.md"><img alt="认定结果" src="https://img.shields.io/badge/查看-认定结果-14B8A6?style=for-the-badge" /></a>
 </p>
 
@@ -70,26 +70,26 @@ S2E正以金融领域的小规模闭环测试检验协作、验证与回报机�
 
 我们希望遇见既能提出独立判断，也能把方案真正做出来的人。无论你擅长量化研究、数据工程、回测与执行、人工智能与模型评估、风险控制，还是贡献证明与组织治理，都可以在这里找到值得长期投入的问题。
 
-### 两种加入路径
+### 申请加入
 
-| 直接申请加入 | 从公开挑战开始 |
-|---|---|
-| 发送简历、GitHub 主页、代表项目或研究报告。通过双方沟通和审核后，以正式协议确定职责、薪酬与贡献激励。 | 选择一个真实挑战，提交可复现成果。获得认定的成果既可获得对应奖金，也可作为申请加入时的能力证明。 |
+请提供简历、GitHub 主页、代表项目或研究报告。已有的挑战认定结果也可作为能力证明。通过双方沟通和审核后，以正式协议确定职责、薪酬与贡献激励。
 
 > 想和我们一起建设？发送材料至 `join@singularityx.tech`，邮件标题使用：`[Join SingularityX] <姓名或 GitHub 用户名>`。邮件正文请注明本人姓名和有效联系方式。
 
-## 当前公开挑战
+## 公开挑战存档
+
+> **全部挑战已关闭（2026-12-18）**
+>
+> 挑战一（`SX-CH-001`）的 S 档和挑战四（`SX-CH-004`）的 S、A 两档已关闭。至此，四项挑战均不再接收首次提交、升级提交或新的认定申请。各挑战关闭公告前已完整送达的材料，按原有队列与回复规则处理。
 
 | 编号 | 挑战 | 赏金上限 | 当前档位 | 入口 |
 |---|---|---:|---|---|
-| SX-CH-001 | 因果链多跳推理不确定性量化 | 7,000 元 | S 开放；A 已发放并关闭 | [查看题面](challenge-board/tasks/SX-CH-001-causal-chain-uncertainty.md) |
+| SX-CH-001 | 因果链多跳推理不确定性量化 | 7,000 元 | 已关闭（A 档奖金已发放） | [查看已关闭题面](challenge-board/tasks/SX-CH-001-causal-chain-uncertainty.md) |
 | SX-CH-002 | Tardis 与 Binance 行情一致性 | 8,800 元 | 已关闭（S / A 均关闭） | [查看已关闭题面](challenge-board/tasks/SX-CH-002-market-data-consistency.md) |
 | SX-CH-003 | 论文策略到真实回测的运行契约 | 9,500 元 | 已关闭（S / A 均关闭） | [查看已关闭题面](challenge-board/tasks/SX-CH-003-paper-strategy-runtime-contract.md) |
-| SX-CH-004 | 公开经典策略池稳健高夏普 Alpha 挖掘 | 12,000 元 | S / A 开放 | [查看题面](challenge-board/tasks/SX-CH-004-public-alpha-selection.md) |
+| SX-CH-004 | 公开经典策略池稳健高夏普 Alpha 挖掘 | 12,000 元 | 已关闭（S / A 均关闭） | [查看已关闭题面](challenge-board/tasks/SX-CH-004-public-alpha-selection.md) |
 
 赏金金额为完整挑战的公开上限，不是保证付款。认定以题面要求、复现结果、评审结论、贡献证据、适用协议和合规要求为准。档位变化以[状态页](challenge-board/STATUS.zh-CN.md)为唯一权威入口。
-
-> **档位关闭与挑战次数说明：** 每位提交者对同一挑战原则上只有 1 次首次提交机会。对于 A 档仍开放的挑战，首次提交未达到 S 档但达到 A 档标准的，可获得 A 档认证，并解锁 1 次仅用于申请 S 档的完整升级机会。某一挑战的 A 档经认证成功并公告关闭后，后续提交只评定仍开放的档位，不再补充进行 A 档认定或“A 档等效”核验。`SX-CH-001` 的 A 档已经发放并关闭，当前只评定 S 档；本阶段首次提交如未达到 S 档标准，不产生第二次挑战机会。
 
 > **挑战关闭公告（2026-08-03）：** `SX-CH-002` 已整体关闭，S、A 两档均不再接收新的提交或认定申请。关闭公告前已经完整送达的材料，按原有队列与回复规则处理。
 
@@ -110,19 +110,6 @@ S2E正以金融领域的小规模闭环测试检验协作、验证与回报机�
 - [查看第一阶段记录](challenge-board/results/SX-CH-001-phase-1-results.zh-CN.md)
 
 公开结果仅保留匿名编号、认定档位、奖金状态和脱敏摘要。经授权展示的 GitHub 资料与代码已完成一周公示，当前不再提供公开入口。
-
-## 如何提交挑战方案
-
-以下解答提交流程仅适用于 `SX-CH-001` 至 `SX-CH-004`。金融研究问题征集按[问题征集规则](open-research/README.zh-CN.md)受理未解决的问题及前期思考或探索，不适用下列成果提交要求。
-
-1. 阅读[挑战列表](challenge-board/README.zh-CN.md)、具体题面和[最新档位状态](challenge-board/STATUS.zh-CN.md)。
-2. 准备完整代码包、运行说明、复现命令、测试结果、环境信息、已知限制及权利声明。
-3. 默认私密发送至 `join@singularityx.tech`，邮件标题使用：`[Challenge Submission] <Challenge ID> - <姓名>`；邮件正文必须附带 **本人真实姓名、有效联系方式和本人 GitHub 主页完整链接**（`https://github.com/<用户名>`）。联系方式至少提供一种常用邮箱、手机号码或微信；GitHub 主页为必填，不能用用户名、代码仓库链接、组织主页或他人主页代替。
-4. 仅在主动选择公开代码和报告时使用公开 Pull Request；仍须通过上述邮箱提交三项必填信息并注明 PR 链接。不要公开私人联系方式、凭证、私有数据、账户信息或未公开策略。
-
-**姓名、有效联系方式、本人 GitHub 主页链接三项均为必填，首次提交与升级提交同样适用。信息缺失、联系方式无效或主页链接不符合要求的，视为材料不完整，补齐前不进入正式评审。** 可直接使用[提交邮件模板](docs/challenge-submission-template.zh-CN.md)。
-
-每位提交者对同一挑战有 1 次首次提交机会。对于 A 档仍开放的挑战，首次提交未达到 S 档但达到 A 档标准的，可正式认定为 A 档，并自 A 档认证确认邮件发出之时起 5 个自然日（120 小时）内，提交 1 个仅申请 S 档的完整升级版本，每人每题最多 2 次。A 档公告关闭后，后续提交只评定仍开放的档位，不再补充进行 A 档认定或等效核验；对于当前只开放 S 档的挑战，首次提交未达到 S 档标准的，不产生第二次提交机会。完整规则见[贡献指南](CONTRIBUTING.md)、对应题面及[最新档位状态](challenge-board/STATUS.zh-CN.md)。
 
 ## 金融研究问题征集与采纳奖励
 
@@ -219,7 +206,7 @@ S2E正以金融领域的小规模闭环测试检验协作、验证与回报机�
 
 - 官网：[singularity-x.ai](https://singularity-x.ai)
 - 组织申请：`join@singularityx.tech`，标题使用 `[Join SingularityX] <姓名或 GitHub 用户名>`；正文注明本人姓名和有效联系方式
-- 挑战提交：`join@singularityx.tech`，标题使用 `[Challenge Submission] <Challenge ID> - <姓名>`；正文必须注明本人真实姓名、有效联系方式和本人 GitHub 主页完整链接（三项必填）
+- 四项公开挑战均已关闭，详见[挑战状态页](challenge-board/STATUS.zh-CN.md)。
 - 公开提问：`join@singularityx.tech`，标题使用 `[Open Question] <问题名称>`；提交内容见[问题模板](open-research/templates/question.zh-CN.md)
 - 隐私请求与合规投诉：`join@singularityx.tech`
 - 解释权声明：所有解释权归零界演化所有。

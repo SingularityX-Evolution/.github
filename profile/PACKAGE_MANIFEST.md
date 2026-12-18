@@ -69,11 +69,17 @@ open-research/templates/question.zh-CN.md
 - Provides bilingual question rules, adoption and publication records, a question template, a platform challenge-announcement template and the GitHub question Issue form.
 - Accepts only unresolved financial questions with prior thinking or investigation; completed solutions and standalone work-award applications are outside the current intake.
 - Lists CNY 2,000 / 5,000 / 10,000 question awards based on the question’s value, not solution progress. Formal adoption confirms the award, followed by payment and development into a public challenge. Initial feedback is provided within 5 working days of complete materials; payment arrangements are communicated by email without a fixed payment deadline in the question rules. Future solution awards require separate task announcements.
-- Places question proposals before the homepage’s value-assessment section, puts the detailed-framework links on a separate line with a bold label, and provides a concise challenge-submission email template. Question-program pages do not reproduce references to earlier challenges.
+- Places question proposals before the homepage’s value-assessment section, puts the detailed-framework links on a separate line with a bold label, and archives the original challenge-submission email template. Question-program pages do not reproduce references to earlier challenges.
 - Omits solution-submission templates and general solution, improvement, verification and major-project award tables from this question intake.
-- Preserves existing challenge statements, acceptance requirements, awards, results and task hashes, with scope notes separating the two processes.
+- Keeps question proposals separate from the four archived challenges.
 
 ## Main changes in this package
+
+### Public challenge closures — 2026-12-18
+
+- Closes Grade S for `SX-CH-001` and both grades for `SX-CH-004`. The closure dates for `SX-CH-002` and `SX-CH-003` and the earlier Grade A payment for `SX-CH-001` are unchanged.
+- Updates bilingual status, results and submission guidance. Complete materials received before each closure remain subject to the original queue and response rules.
+- Refreshes SHA256 records for the two revised task pages and the `SX-CH-004` evaluation standard. The research question program is unchanged.
 
 ### Brand story and mission — 2026-11-17
 
@@ -168,25 +174,13 @@ open-research/templates/question.zh-CN.md
 
 ## Challenge set
 
-| ID | Difficulty | CNY bounty cap | Grade closure rule | Task page |
+| ID | Difficulty | CNY bounty cap | Closure status | Task page |
 |---|---:|---:|---:|---|
-| SX-CH-001 | Advanced | Up to RMB 7,000 | No fixed time limit; S / A grades close independently once certified | `challenge-board/tasks/SX-CH-001-causal-chain-uncertainty.md` |
+| SX-CH-001 | Advanced | Up to RMB 7,000 | Closed in full on 2026-12-18 | `challenge-board/tasks/SX-CH-001-causal-chain-uncertainty.md` |
 | SX-CH-002 | Hard | Up to RMB 8,800 | Closed in full on 2026-08-03 | `challenge-board/tasks/SX-CH-002-market-data-consistency.md` |
 | SX-CH-003 | Hard | Up to RMB 9,500 | Closed in full on 2026-10-28 | `challenge-board/tasks/SX-CH-003-paper-strategy-runtime-contract.md` |
-| SX-CH-004 | Flagship | Up to RMB 12,000 | No fixed time limit; S / A grades close independently once certified | `challenge-board/tasks/SX-CH-004-public-alpha-selection.md` |
+| SX-CH-004 | Flagship | Up to RMB 12,000 | Closed in full on 2026-12-18 | `challenge-board/tasks/SX-CH-004-public-alpha-selection.md` |
 
-## Submission channel
+## Submission status
 
-Unless a challenge statement specifies a dedicated submission address, challenge submissions should be sent privately to:
-
-```text
-join@singularityx.tech
-```
-
-Email subject format:
-
-```text
-[Challenge Submission] <Challenge ID> - <Name>
-```
-
-The email body must include the contributor's real name, valid contact details, and full personal GitHub profile URL (all three required). Formal review will not begin until these details are complete. See the [English template](docs/challenge-submission-template.md) / [中文模板](docs/challenge-submission-template.zh-CN.md).
+All four challenges (`SX-CH-001` through `SX-CH-004`) are closed. We no longer accept initial submissions, upgrades or new recognition applications by email or pull request. The [financial research question program](open-research/README.md) remains open.

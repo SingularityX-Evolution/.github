@@ -10,7 +10,7 @@ SingularityX Evolution is dedicated to building intelligent decision systems cen
 
 <p>
   <a href="mailto:join@singularityx.tech?subject=%5BJoin%20SingularityX%5D"><img alt="Apply to Join" src="https://img.shields.io/badge/Apply-to%20Join-7C3AED?style=for-the-badge" /></a>
-  <a href="challenge-board/README.md"><img alt="View Challenges" src="https://img.shields.io/badge/View-Challenges-0A66C2?style=for-the-badge" /></a>
+  <a href="challenge-board/README.md"><img alt="View challenge archive" src="https://img.shields.io/badge/View-Challenge%20Archive-0A66C2?style=for-the-badge" /></a>
   <a href="challenge-board/results/SX-CH-001-results.md"><img alt="Recognition Results" src="https://img.shields.io/badge/View-Results-14B8A6?style=for-the-badge" /></a>
 </p>
 
@@ -70,26 +70,26 @@ Let one person's important discovery become the starting point for others to exp
 
 We want to meet people who can form independent judgments and turn ideas into working results. Whether your strength is quantitative research, data engineering, backtesting and execution, AI and model evaluation, risk control, or contribution governance, you can find problems here that are worth sustained effort.
 
-### Two paths to join
+### Apply to join
 
-| Apply directly | Start with a public challenge |
-|---|---|
-| Send a résumé, GitHub profile, representative project, or research report. After mutual discussion and review, responsibilities, compensation, and contribution incentives are set out in formal agreements. | Choose a real challenge and submit reproducible work. Recognized work may earn the corresponding bounty and serve as evidence when applying to join. |
+Send a résumé, GitHub profile, representative project or research report. You can also include work recognized in previous challenges. After mutual discussion and review, formal agreements set out responsibilities, compensation and contribution incentives.
 
 > Want to build with us? Email your materials to `join@singularityx.tech` with the subject: `[Join SingularityX] <Name or GitHub Username>`. Include your name and valid contact details in the email body.
 
-## Current public challenges
+## Public challenge archive
+
+> **All challenges closed as of December 18, 2026**
+>
+> Grade S for `SX-CH-001` and both grades for `SX-CH-004` are now closed. All four challenges have stopped accepting initial submissions, upgrades and new recognition applications. The original queue and response rules apply to complete materials received before each respective closure notice.
 
 | ID | Challenge | Bounty cap | Current grades | Entry |
 |---|---|---:|---|---|
-| SX-CH-001 | Multi-Hop Causal Chain Uncertainty Quantification | RMB 7,000 | S open; A awarded and closed | [View challenge](challenge-board/tasks/SX-CH-001-causal-chain-uncertainty.md) |
+| SX-CH-001 | Multi-Hop Causal Chain Uncertainty Quantification | RMB 7,000 | Closed (Grade A paid) | [View closed challenge](challenge-board/tasks/SX-CH-001-causal-chain-uncertainty.md) |
 | SX-CH-002 | Tardis and Binance Market-Data Consistency | RMB 8,800 | Closed (S / A closed) | [View closed challenge](challenge-board/tasks/SX-CH-002-market-data-consistency.md) |
 | SX-CH-003 | Runtime Contract from Paper Strategy to Real Backtesting | RMB 9,500 | Closed (S / A closed) | [View closed challenge](challenge-board/tasks/SX-CH-003-paper-strategy-runtime-contract.md) |
-| SX-CH-004 | Robust High-Sharpe Alpha Mining from a Public Classic Strategy Pool | RMB 12,000 | S / A open | [View challenge](challenge-board/tasks/SX-CH-004-public-alpha-selection.md) |
+| SX-CH-004 | Robust High-Sharpe Alpha Mining from a Public Classic Strategy Pool | RMB 12,000 | Closed (S / A closed) | [View closed challenge](challenge-board/tasks/SX-CH-004-public-alpha-selection.md) |
 
 Bounty amounts are public caps for complete challenges, not guaranteed payments. Recognition depends on the challenge requirements, reproducibility results, review conclusions, contribution evidence, applicable agreements, and compliance requirements. Use the [status page](challenge-board/STATUS.md) as the authoritative entry point for grade changes.
-
-> **Grade closure and submission opportunities:** Each contributor normally has one initial submission opportunity per challenge. While Grade A remains open, an initial submission that does not meet Grade S but does meet Grade A may be certified at Grade A, unlocking one complete Grade S-only upgrade. Once Grade A for a challenge has been certified, awarded, and announced closed, later submissions are evaluated only against grades that remain open; they do not receive a supplemental Grade A decision or a retrospective “Grade A-equivalent” review. Grade A for `SX-CH-001` has been awarded and closed, so only Grade S is currently evaluated; an initial submission in this phase that does not meet Grade S does not create a second submission opportunity.
 
 > **Challenge closure notice (2026-08-03):** `SX-CH-002` is closed in full. Neither Grade S nor Grade A accepts new submissions or recognition applications. Complete materials received before the closure notice will be handled under the existing queue and response rules.
 
@@ -110,19 +110,6 @@ Challenge 1 has completed two review phases:
 - [View the Phase 1 record](challenge-board/results/SX-CH-001-phase-1-results.md)
 
 Public results retain only anonymous IDs, recognized grades, bounty status, and anonymized summaries. Authorized GitHub profiles and code completed a one-week public display and are no longer publicly accessible.
-
-## How to submit a challenge solution
-
-The following solution-submission process applies only to `SX-CH-001` through `SX-CH-004`. The [financial research question program](open-research/README.md) accepts unresolved questions with prior thinking or investigation and does not use the work-delivery requirements below.
-
-1. Read the [challenge board](challenge-board/README.md), the selected challenge, and the [latest grade status](challenge-board/STATUS.md).
-2. Prepare a complete code package, running instructions, reproduction commands, test results, environment details, known limitations, and rights statements.
-3. Submit privately by default to `join@singularityx.tech` with the subject: `[Challenge Submission] <Challenge ID> - <Name>`. The email body must include **your real name, valid contact details, and the full URL of your own personal GitHub profile** (`https://github.com/<username>`). Provide at least one regularly checked email address, phone number, or WeChat ID. The profile URL is mandatory; a username alone, repository URL, organization profile, or another person's profile is insufficient.
-4. Use a public Pull Request only when intentionally disclosing the code and report. You must still email all three required details to the address above and include the PR URL. Never publish private contact details, credentials, private data, account information, or non-public strategies.
-
-**Name, valid contact details, and a personal GitHub profile URL are mandatory for both initial and upgraded submissions. Missing information, invalid contact details, or a non-compliant profile URL makes the submission incomplete; formal review will not begin until the information is complete.** Use the [submission email template](docs/challenge-submission-template.md).
-
-Each contributor has one initial submission opportunity per challenge. While Grade A remains open, an initial submission that does not meet Grade S but does meet Grade A may be formally certified at Grade A. That certification unlocks one complete Grade S-only upgrade within five calendar days (120 hours) from the time the Grade A confirmation email is sent, for a maximum of two submissions per contributor per challenge. After Grade A is announced closed, later submissions are evaluated only against grades that remain open and receive no supplemental Grade A decision or equivalent review. For a challenge where only Grade S remains open, an initial submission that does not meet Grade S does not create a second submission opportunity. See the [contribution guide](CONTRIBUTING.md), the selected challenge, and the [latest grade status](challenge-board/STATUS.md) for complete rules.
 
 ## Financial research questions and adoption awards
 
@@ -219,7 +206,7 @@ Platform content, tasks, examples, models, code, backtests, and user work are fo
 
 - Website: [singularity-x.ai](https://singularity-x.ai)
 - Membership applications: `join@singularityx.tech`, subject `[Join SingularityX] <Name or GitHub Username>`; include your name and valid contact details in the email body
-- Challenge submissions: `join@singularityx.tech`, subject `[Challenge Submission] <Challenge ID> - <Name>`; include your real name, valid contact details, and the full URL of your own personal GitHub profile in the email body (all three required)
+- All four public challenges are closed. See the [challenge status page](challenge-board/STATUS.md).
 - Research questions: `join@singularityx.tech`, subject `[Open Question] <Question title>`; see the [question template](open-research/templates/question.md)
 - Privacy requests and compliance complaints: `join@singularityx.tech`
 - Interpretation rights: All rights of interpretation are reserved by SingularityX Evolution (零界演化).

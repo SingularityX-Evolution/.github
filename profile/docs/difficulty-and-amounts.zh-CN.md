@@ -1,5 +1,9 @@
 # 难度等级与赏金上限
 
+> **全部挑战已关闭（2026-12-18）**
+>
+> 挑战一（`SX-CH-001`）的 S 档和挑战四（`SX-CH-004`）的 S、A 两档已关闭。至此，四项挑战均不再接收首次提交、升级提交或新的认定申请。各挑战关闭公告前已完整送达的材料，按原有队列与回复规则处理。
+
 > **适用范围：** 本页适用于 `SX-CH-001` 至 `SX-CH-004`。金融研究问题征集当前仅受理经过思考或探索、仍未解决的问题，采纳后给予提问奖金并转为公开挑战，详见[征集规则](../open-research/README.zh-CN.md)与[采纳及发布记录](../open-research/STATUS.zh-CN.md)。
 
 **规则解释主体：** 零界演化
@@ -12,16 +16,16 @@
 | Hard | 最高 8,800–9,500 元 | SX-CH-002, SX-CH-003 | 需要可复用工程框架、通道级归因、运行契约、结构化错误处理或可复现系统设计。 |
 | Flagship | 最高 12,000 元 | SX-CH-004 | 需要完整可运行的 Alpha 挖掘与组合筛选模块，并具备成本约束、反作弊、反过拟合和可复现工程交付能力。 |
 
-## 当前挑战分级
+## 已关闭挑战分级
 
 挑战按照人民币赏金上限从低到高排列。
 
-| ID | 题面页标题 | 难度 | 人民币赏金上限 | 等级关闭规则 | 题面页 |
+| ID | 题面页标题 | 难度 | 人民币赏金上限 | 关闭状态 | 题面页 |
 |---|---|---:|---:|---:|---|
-| SX-CH-001 | 自建因果链多跳推理的不确定性无法量化 | Advanced | 7,000 元 | 无固定时间限制；S / A 各档独立关闭 | `challenge-board/tasks/SX-CH-001-causal-chain-uncertainty.md` |
+| SX-CH-001 | 自建因果链多跳推理的不确定性无法量化 | Advanced | 7,000 元 | 已整体关闭（2026-12-18） | `challenge-board/tasks/SX-CH-001-causal-chain-uncertainty.md` |
 | SX-CH-002 | 提升 Tardis 历史数据与 Binance 实时采集数据在四个永续合约上的一致性，并定位剩余行情与因子差异原因 | Hard | 8,800 元 | 已整体关闭（2026-08-03） | `challenge-board/tasks/SX-CH-002-market-data-consistency.md` |
 | SX-CH-003 | 从交易论文到真实回测的统一策略运行契约 | Hard | 9,500 元 | 已整体关闭（2026-10-28） | `challenge-board/tasks/SX-CH-003-paper-strategy-runtime-contract.md` |
-| SX-CH-004 | 公开经典策略池稳健高夏普 Alpha 挖掘 | Flagship | 12,000 元 | 无固定时间限制；S / A 各档独立关闭 | `challenge-board/tasks/SX-CH-004-public-alpha-selection.md` |
+| SX-CH-004 | 公开经典策略池稳健高夏普 Alpha 挖掘 | Flagship | 12,000 元 | 已整体关闭（2026-12-18） | `challenge-board/tasks/SX-CH-004-public-alpha-selection.md` |
 
 实际赏金认定以提交成果、复现结果、评审结论、贡献证据、适用协议、合规要求和赏金评审流程为准。
 

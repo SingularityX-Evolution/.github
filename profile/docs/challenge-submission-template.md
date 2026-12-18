@@ -2,10 +2,7 @@
 
 [中文版本](challenge-submission-template.zh-CN.md) | [Homepage](../README.md) | [Challenge board](../challenge-board/README.md)
 
-To: `join@singularityx.tech`  
-Subject: `[Challenge Submission] <Challenge ID> - <Name>`
-
-Confirm that the challenge and requested grade remain open, then complete the body below. Use this template for initial submissions and authorized upgrades.
+> **Archive only.** [All four challenges are closed](../challenge-board/STATUS.md). Initial submissions, upgrades and new recognition applications are closed. Please do not send personal information using this template.
 
 ```text
 Challenge ID:

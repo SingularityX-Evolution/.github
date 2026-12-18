@@ -4,13 +4,19 @@
 
 This package merges the SingularityX organization homepage with the open research challenge homepage into a single external-facing GitHub homepage package.
 
+## Public challenge closures — 2026-12-18
+
+- Closes Grade S for `SX-CH-001` and both grades for `SX-CH-004`. The closure dates for `SX-CH-002` and `SX-CH-003` and the earlier Grade A payment for `SX-CH-001` are unchanged.
+- Updates bilingual status, results and submission guidance. Complete materials received before each closure remain subject to the original queue and response rules.
+- Refreshes SHA256 records for the two revised task pages and the `SX-CH-004` evaluation standard. The research question program is unchanged.
+
 ## Financial research question intake
 
 The `open-research/` directory and research question Issue form provide an ongoing call for unresolved financial questions that participants have already thought through or investigated. Written adoption confirms a question award; the proposer is paid and the question developed into an `SX-OR-` public challenge. The current call does not accept already solved problems or complete solutions. Subsequent solution requirements and awards are announced separately for each resulting challenge.
 
-The package includes question and challenge-announcement templates only. When updating an earlier question-intake package, remove the superseded `open-research/templates/solution.md` and `open-research/templates/solution.zh-CN.md` files. Existing `SX-CH-001` through `SX-CH-004` task files, awards, results and SHA256 records are unchanged. Homepage entry points and bilingual scope notes distinguish their existing solution submissions from the question-only call.
+The package includes question and challenge-announcement templates only. When updating an earlier question-intake package, remove the superseded `open-research/templates/solution.md` and `open-research/templates/solution.zh-CN.md` files. The question intake is separate from the four archived challenges.
 
-## This revision — 2026-11-17
+## Previous revision — 2026-11-17
 
 - Adds the supplied brand story before the research introduction on both GitHub homepages and within the website organization-introduction copy in both languages.
 - Preserves the complete Chinese text about the inspiration from Ray Kurzweil’s *The Singularity Is Nearer*, the meaning of “零界” and “演化”, and the organization’s mission. The English text is a corresponding translation, with the 2045 timeline attributed to the book’s prediction.
@@ -109,23 +115,13 @@ The package includes question and challenge-announcement templates only. When up
 
 ## Challenge set and bounty caps
 
-| ID | Difficulty | CNY bounty cap | Grade closure rule | Task page |
+| ID | Difficulty | CNY bounty cap | Closure status | Task page |
 |---|---:|---:|---:|---|
-| SX-CH-001 | Advanced | Up to RMB 7,000 | No fixed time limit; S / A grades close independently once certified | `challenge-board/tasks/SX-CH-001-causal-chain-uncertainty.md` |
+| SX-CH-001 | Advanced | Up to RMB 7,000 | Closed in full on 2026-12-18 | `challenge-board/tasks/SX-CH-001-causal-chain-uncertainty.md` |
 | SX-CH-002 | Hard | Up to RMB 8,800 | Closed in full on 2026-08-03 | `challenge-board/tasks/SX-CH-002-market-data-consistency.md` |
 | SX-CH-003 | Hard | Up to RMB 9,500 | Closed in full on 2026-10-28 | `challenge-board/tasks/SX-CH-003-paper-strategy-runtime-contract.md` |
-| SX-CH-004 | Flagship | Up to RMB 12,000 | No fixed time limit; S / A grades close independently once certified | `challenge-board/tasks/SX-CH-004-public-alpha-selection.md` |
+| SX-CH-004 | Flagship | Up to RMB 12,000 | Closed in full on 2026-12-18 | `challenge-board/tasks/SX-CH-004-public-alpha-selection.md` |
 
-## Submission email
+## Submission status
 
-```text
-join@singularityx.tech
-```
-
-Recommended subject:
-
-```text
-[Challenge Submission] <Challenge ID> - <Name>
-```
-
-The email body must include the contributor's real name, valid contact details, and full personal GitHub profile URL (all three required). Formal review will not begin until these details are complete. See the [English template](docs/challenge-submission-template.md) / [中文模板](docs/challenge-submission-template.zh-CN.md).
+All four challenges (`SX-CH-001` through `SX-CH-004`) are closed. We no longer accept initial submissions, upgrades or new recognition applications by email or pull request. The [financial research question program](open-research/README.md) remains open.

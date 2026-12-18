@@ -10,7 +10,14 @@ The [question program](open-research/README.md) currently accepts unresolved fin
 
 本阶段仅征集经过思考或探索、仍未解决的金融问题，不接收已经解决的问题或完整解决方案。按[问题征集规则](open-research/README.zh-CN.md)及[问题模板](open-research/templates/question.zh-CN.md)提交；奖金按题目价值评定，不按解题进度分档；采纳后向提出者发放奖金，并转为公开挑战。可持续补充问题思考及探索材料，私人联系信息通过邮件提供。
 
-The original solution requirements below continue to apply to `SX-CH-001` through `SX-CH-004`. Their awards, submission limits and upgrade windows are unchanged. 下列原挑战规则不作为本问题征集的成果交付要求。
+## Closed challenges / 已关闭挑战
+
+All four challenges (`SX-CH-001` through `SX-CH-004`) are closed. We no longer accept initial submissions, upgrades or new recognition applications by email or pull request. See the [status page](challenge-board/STATUS.md).
+
+挑战一至四（`SX-CH-001` 至 `SX-CH-004`）均已关闭，不再通过邮件或 PR 受理首次提交、升级提交或新的认定申请。详见[状态页](challenge-board/STATUS.zh-CN.md)。下列历史规则仅供查阅，不适用于金融研究问题征集。
+
+<details>
+<summary>Archived submission rules for the four closed challenges / 四项已关闭挑战的原提交规则</summary>
 
 ## Submission requirements
 
@@ -93,6 +100,8 @@ security and data-source statement
 A public PR may be used when the contributor chooses public disclosure. Public PR submissions should include reproduction commands, data-source notes, outputs, reports, known limitations, and the linked challenge ID. The contributor must also privately email their real name, valid contact details, and personal GitHub profile URL to `join@singularityx.tech`, including the challenge ID and PR URL so the details can be matched to the code. Formal review will not begin until all three required details are complete. Keep private contact details out of the public PR and code files.
 
 Do not include any sensitive, private, confidential, customer, account, credential, paid-data, third-party-restricted, or non-public strategy material in a public PR.
+
+</details>
 
 ## Rules, privacy, and legal statement check
 

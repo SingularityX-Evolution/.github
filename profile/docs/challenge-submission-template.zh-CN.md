@@ -2,10 +2,7 @@
 
 [English](challenge-submission-template.md) ｜ [返回首页](../README.zh-CN.md) ｜ [挑战列表](../challenge-board/README.zh-CN.md)
 
-收件人：`join@singularityx.tech`  
-邮件标题：`[Challenge Submission] <挑战编号> - <姓名>`
-
-确认题目及申请档位仍开放后，复制以下正文填写。首次提交及获准的升级提交均使用本模板。
+> **仅供存档。** [四项挑战均已关闭](../challenge-board/STATUS.zh-CN.md)，不再受理首次提交、升级提交或新的认定申请。请勿使用此模板发送个人信息。
 
 ```text
 挑战编号：

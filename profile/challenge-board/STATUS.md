@@ -1,5 +1,9 @@
 # S / A Grade Status Table
 
+> **All challenges closed as of December 18, 2026**
+>
+> Grade S for `SX-CH-001` and both grades for `SX-CH-004` are now closed. All four challenges have stopped accepting initial submissions, upgrades and new recognition applications. The original queue and response rules apply to complete materials received before each respective closure notice.
+
 > **Scope:** This page covers `SX-CH-001` through `SX-CH-004`. The financial research question program currently accepts only unresolved questions supported by prior thinking or investigation. Adoption leads to a question award and a public challenge; see the [question rules](../open-research/README.md) and [adoption and publication records](../open-research/STATUS.md).
 
 **Rule interpretation body:** SingularityX
@@ -10,13 +14,13 @@ This table shows whether each S / A bounty grade is open or closed for the curre
 
 | Phase | Status | Recognized challenge | Results announcement | Last updated |
 |---|---|---|---|---|
-| Phase 1 | Review completed; challenge remains open | SX-CH-001 | [View results announcement](./results/SX-CH-001-phase-1-results.md) | 2026-06-22 |
+| Phase 1 | Review completed | SX-CH-001 | [View results announcement](./results/SX-CH-001-phase-1-results.md) | 2026-06-22 |
 
 On June 22, 2026, the Phase 1 review was completed. Multiple submissions were received during this phase. Following technical review and reproducibility verification, two submissions received recognition: `SX-CH-001-P1-B-001` received Grade B recognition, with a recognized bounty of RMB 2,700; `SX-CH-001-P1-C-001` received Grade C recognition, with a recognized bounty of RMB 900. We thank all participants for their exploration and contributions in the relevant areas.
 
 The announcement publishes anonymous recognition information and anonymized solution summaries. The authorized code materials and GitHub profiles completed a one-week public display and are no longer publicly accessible.
 
-**Phase 2 review result (2026-07-06):** The `SX-CH-001` Grade A bounty has been paid and Grade A is closed. Grade S remains open. This challenge no longer accepts new Grade A recognition applications.
+**Phase 2 review result (2026-07-06):** The `SX-CH-001` Grade A bounty has been paid and Grade A is closed.
 
 [View the full results announcement](./results/SX-CH-001-results.md)
 
@@ -24,15 +28,16 @@ The announcement publishes anonymous recognition information and anonymized solu
 
 **Challenge closure notice (2026-10-28):** `SX-CH-003` is closed in full. Neither Grade S nor Grade A accepts new submissions or recognition applications. Complete materials received before the closure notice will be handled under the existing queue and response rules.
 
+## Challenge closures
 
 | Challenge ID | Challenge | S grade | A grade | Last updated |
 |---|---|---:|---:|---|
-| SX-CH-001 | Multi-Hop Causal Chain Uncertainty Quantification | Open | Awarded / closed | 2026-07-06 |
+| SX-CH-001 | Multi-Hop Causal Chain Uncertainty Quantification | Closed | Awarded / closed | 2026-12-18 |
 | SX-CH-002 | Tardis Historical Data and Binance Real-Time Data Consistency | Closed | Closed | 2026-08-03 |
 | SX-CH-003 | Paper Strategy Runtime Contract for Real Backtesting | Closed | Closed | 2026-10-28 |
-| SX-CH-004 | Robust High-Sharpe Alpha Mining from a Public Classic Strategy Pool | Open | Open | 2026-09-17 |
+| SX-CH-004 | Robust High-Sharpe Alpha Mining from a Public Classic Strategy Pool | Closed | Closed | 2026-12-18 |
 
-## Submission opportunities, Grade A-to-S upgrades, grade closure, and concurrent-submission rules
+## Archived submission, upgrade and review rules
 
 1. Each contributor has one initial submission opportunity per challenge. Only if that submission is certified at Grade A may the contributor submit one complete upgraded version within five calendar days (120 hours) from the time the Grade A certification confirmation email is sent. The deadline is determined by the sending timestamp recorded by SingularityX's email system; failure to submit within the window waives the upgrade opportunity. The maximum is two submissions per contributor per challenge.
 2. The upgraded submission may be used only to seek Grade S certification. If it meets the Grade S standard, final certification and settlement are at Grade S; if the Grade A bounty has already been paid, only the difference between the Grade S and Grade A bounties is paid. The same contributor may not collect both grade bounties for the same challenge.

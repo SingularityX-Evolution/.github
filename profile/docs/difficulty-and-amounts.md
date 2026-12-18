@@ -1,5 +1,9 @@
 # Difficulty Levels and Bounty Caps
 
+> **All challenges closed as of December 18, 2026**
+>
+> Grade S for `SX-CH-001` and both grades for `SX-CH-004` are now closed. All four challenges have stopped accepting initial submissions, upgrades and new recognition applications. The original queue and response rules apply to complete materials received before each respective closure notice.
+
 > **Scope:** This page covers `SX-CH-001` through `SX-CH-004`. The financial research question program currently accepts only unresolved questions supported by prior thinking or investigation. Adoption leads to a question award and a public challenge; see the [question rules](../open-research/README.md) and [adoption and publication records](../open-research/STATUS.md).
 
 **Rule interpretation body:** SingularityX
@@ -12,16 +16,16 @@ Each challenge is assigned one difficulty level, one grade closure rule, and one
 | Hard | Up to RMB 8,800–9,500 | SX-CH-002, SX-CH-003 | Reusable engineering framework, channel-level attribution, runtime contract, structured failure handling, or reproducible system design. |
 | Flagship | Up to RMB 12,000 | SX-CH-004 | Complete runnable alpha-mining and portfolio-selection module with cost-aware, anti-cheating, anti-overfitting, and reproducible engineering delivery. |
 
-## Current challenge classification
+## Archived challenge classification
 
 Challenges are listed by CNY bounty cap from low to high.
 
-| ID | Chinese title | Difficulty | CNY bounty cap | Grade closure rule | Challenge page |
+| ID | Chinese title | Difficulty | CNY bounty cap | Closure status | Challenge page |
 |---|---|---:|---:|---:|---|
-| SX-CH-001 | 自建因果链多跳推理的不确定性无法量化 | Advanced | RMB 7,000 | No fixed time limit; S / A grades close independently once certified | `challenge-board/tasks/SX-CH-001-causal-chain-uncertainty.md` |
+| SX-CH-001 | 自建因果链多跳推理的不确定性无法量化 | Advanced | RMB 7,000 | Closed in full (2026-12-18) | `challenge-board/tasks/SX-CH-001-causal-chain-uncertainty.md` |
 | SX-CH-002 | 提升 Tardis 历史数据与 Binance 实时采集数据在四个永续合约上的一致性，并定位剩余行情与因子差异原因 | Hard | RMB 8,800 | Closed in full (2026-08-03) | `challenge-board/tasks/SX-CH-002-market-data-consistency.md` |
 | SX-CH-003 | 从交易论文到真实回测的统一策略运行契约 | Hard | RMB 9,500 | Closed in full (2026-10-28) | `challenge-board/tasks/SX-CH-003-paper-strategy-runtime-contract.md` |
-| SX-CH-004 | 公开经典策略池稳健高夏普 Alpha 挖掘 | Flagship | RMB 12,000 | No fixed time limit; S / A grades close independently once certified | `challenge-board/tasks/SX-CH-004-public-alpha-selection.md` |
+| SX-CH-004 | 公开经典策略池稳健高夏普 Alpha 挖掘 | Flagship | RMB 12,000 | Closed in full (2026-12-18) | `challenge-board/tasks/SX-CH-004-public-alpha-selection.md` |
 
 Actual bounty recognition depends on the submitted artifact, reproducibility result, review conclusion, contribution evidence, applicable agreements, compliance requirements, and the bounty review process.
 
