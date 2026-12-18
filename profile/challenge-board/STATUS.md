@@ -28,6 +28,10 @@ The announcement publishes anonymous recognition information and anonymized solu
 
 **Challenge closure notice (2026-10-28):** `SX-CH-003` is closed in full. Neither Grade S nor Grade A accepts new submissions or recognition applications. Complete materials received before the closure notice will be handled under the existing queue and response rules.
 
+**Challenge closure notice (2026-12-18):** `SX-CH-001` Grade S is now closed. The Grade A bounty was paid and Grade A closed on July 6, 2026. Neither grade accepts new submissions or recognition applications. Complete materials received before the respective grade closure notices will be handled under the existing queue and response rules.
+
+**Challenge closure notice (2026-12-18):** `SX-CH-004` is closed in full. Neither Grade S nor Grade A accepts new submissions or recognition applications. Complete materials received before the closure notice will be handled under the existing queue and response rules.
+
 ## Challenge closures
 
 | Challenge ID | Challenge | S grade | A grade | Last updated |

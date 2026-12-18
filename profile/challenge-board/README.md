@@ -50,6 +50,10 @@ The [status page](./STATUS.md) preserves the original submission and review rule
 
 > **Challenge closure notice (2026-10-28):** `SX-CH-003` is closed in full. Neither Grade S nor Grade A accepts new submissions or recognition applications. Complete materials received before the closure notice will be handled under the existing queue and response rules.
 
+> **Challenge closure notice (2026-12-18):** `SX-CH-001` Grade S is now closed. The Grade A bounty was paid and Grade A closed on July 6, 2026. Neither grade accepts new submissions or recognition applications. Complete materials received before the respective grade closure notices will be handled under the existing queue and response rules.
+
+> **Challenge closure notice (2026-12-18):** `SX-CH-004` is closed in full. Neither Grade S nor Grade A accepts new submissions or recognition applications. Complete materials received before the closure notice will be handled under the existing queue and response rules.
+
 ## Difficulty and bounty note
 
 Difficulty levels and CNY bounty caps are assigned at the complete-challenge level. They are not subtask prices, milestone payments, or guaranteed payouts. Actual bounty recognition depends on submitted artifacts, reproducibility results, review conclusions, contribution evidence, applicable agreements, compliance requirements, and the bounty review process.

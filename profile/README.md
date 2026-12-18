@@ -95,6 +95,10 @@ Bounty amounts are public caps for complete challenges, not guaranteed payments.
 
 > **Challenge closure notice (2026-10-28):** `SX-CH-003` is closed in full. Neither Grade S nor Grade A accepts new submissions or recognition applications. Complete materials received before the closure notice will be handled under the existing queue and response rules.
 
+> **Challenge closure notice (2026-12-18):** `SX-CH-001` Grade S is now closed. The Grade A bounty was paid and Grade A closed on July 6, 2026. Neither grade accepts new submissions or recognition applications. Complete materials received before the respective grade closure notices will be handled under the existing queue and response rules.
+
+> **Challenge closure notice (2026-12-18):** `SX-CH-004` is closed in full. Neither Grade S nor Grade A accepts new submissions or recognition applications. Complete materials received before the closure notice will be handled under the existing queue and response rules.
+
 ## Recognition results for existing public challenges
 
 We have received code submissions for multiple public challenges. After code review, reproducibility checks, and comprehensive assessment, only Challenge 1 (`SX-CH-001`) currently has submissions that meet the recognition standard; no submission for the other challenges has yet been recognized.
