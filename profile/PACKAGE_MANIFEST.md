@@ -1,6 +1,6 @@
 # SingularityX · Anyway 仓库文件清单
 
-共 65 个文件，含本清单。下列路径均相对于仓库根目录。
+共 80 个文件，含本清单。下列路径均相对于仓库根目录。
 
 ```text
 .github/ISSUE_TEMPLATE/challenge-inquiry.yml
@@ -8,6 +8,7 @@
 .github/PULL_REQUEST_TEMPLATE.md
 .gitignore
 CONTRIBUTING.md
+CONTRIBUTING.zh-CN.md
 MERGE_NOTES.md
 PACKAGE_MANIFEST.md
 README.md
@@ -24,12 +25,18 @@ challenge-board/results/SX-CH-001-phase-1-results.md
 challenge-board/results/SX-CH-001-phase-1-results.zh-CN.md
 challenge-board/results/SX-CH-001-results.md
 challenge-board/results/SX-CH-001-results.zh-CN.md
+challenge-board/tasks/SX-CH-001-causal-chain-uncertainty.en.md
 challenge-board/tasks/SX-CH-001-causal-chain-uncertainty.md
+challenge-board/tasks/SX-CH-002-market-data-consistency.en.md
 challenge-board/tasks/SX-CH-002-market-data-consistency.md
+challenge-board/tasks/SX-CH-003-paper-strategy-runtime-contract.en.md
 challenge-board/tasks/SX-CH-003-paper-strategy-runtime-contract.md
+challenge-board/tasks/SX-CH-004-evaluation-standard.en.md
 challenge-board/tasks/SX-CH-004-evaluation-standard.md
+challenge-board/tasks/SX-CH-004-public-alpha-selection.en.md
 challenge-board/tasks/SX-CH-004-public-alpha-selection.md
 docs/challenge-source-integrity.md
+docs/challenge-source-integrity.zh-CN.md
 docs/challenge-submission-template.md
 docs/challenge-submission-template.zh-CN.md
 docs/difficulty-and-amounts.md
@@ -44,6 +51,7 @@ docs/user-agreement-challenge-rules-and-legal-statement.md
 docs/user-agreement-challenge-rules-and-legal-statement.zh-CN.md
 docs/value-assessment-system.md
 docs/value-assessment-system.zh-CN.md
+open-research/ANYWAY.md
 open-research/ANYWAY.zh-CN.md
 open-research/README.md
 open-research/README.zh-CN.md
@@ -57,12 +65,19 @@ open-research/archive-v11/templates/challenge.md
 open-research/archive-v11/templates/challenge.zh-CN.md
 open-research/archive-v11/templates/question.md
 open-research/archive-v11/templates/question.zh-CN.md
+open-research/guide/funding.md
 open-research/guide/funding.zh-CN.md
+open-research/guide/publication.md
 open-research/guide/publication.zh-CN.md
+open-research/guide/reuse.md
 open-research/guide/reuse.zh-CN.md
+open-research/guide/review.md
 open-research/guide/review.zh-CN.md
+open-research/guide/submission.md
 open-research/guide/submission.zh-CN.md
+open-research/templates/acceptance.md
 open-research/templates/acceptance.zh-CN.md
+open-research/templates/bounty.md
 open-research/templates/bounty.zh-CN.md
 open-research/templates/challenge.md
 open-research/templates/challenge.zh-CN.md

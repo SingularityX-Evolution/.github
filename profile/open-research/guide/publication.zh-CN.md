@@ -1,5 +1,7 @@
 # 在 Anyway 发布问题
 
+[English](publication.md)
+
 ## 发布前由提问者准备
 
 通过筛选并受邀加入 Anyway 后，主办方会书面通知你采纳等级及对应积分。请与主办方另行商定解答悬赏金额，完成[悬赏金额确认单](../templates/bounty.zh-CN.md)。再按[问题发布与解答验收标准模板](../templates/acceptance.zh-CN.md)编写题面，由你担任主审。

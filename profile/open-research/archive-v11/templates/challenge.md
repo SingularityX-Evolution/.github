@@ -1,4 +1,4 @@
-> **历史版本**　仅供核对旧投稿。当前计划见[新一期规则](../../README.zh-CN.md)。
+> **Archive** — For earlier submissions only. See the [current rules](../../README.md).
 
 # Public Challenge Template for an Adopted Question
 

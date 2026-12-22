@@ -33,7 +33,7 @@ The Phase 2 review was completed on July 6, 2026. Following code review, data in
 |---|---:|---:|---|
 | SX-CH-001 Phase 2 recognized solution | Grade A | RMB 4,000 (paid) | Provides a substantially complete engineering structure and execution workflow. For multi-hop causal chains, it uses log-odds evidence accumulation, depth decay, and non-naive aggregation; outputs confidence estimates and intervals; and implements stopping rules, a calibration framework, and baseline comparisons. The solution meets the “substantially solved” standard but does not yet satisfy every Grade S requirement for historical sample size, calibration metrics, and complete validation evidence. |
 
-`SX-CH-001` closed in full on December 18, 2026. Neither grade accepts new submissions or recognition applications. See the [archived challenge](../tasks/SX-CH-001-causal-chain-uncertainty.md) and [status page](../STATUS.md).
+`SX-CH-001` closed in full on December 18, 2026. Neither grade accepts new submissions or recognition applications. See the [archived challenge](../tasks/SX-CH-001-causal-chain-uncertainty.en.md) and [status page](../STATUS.md).
 
 ## Public information note
 

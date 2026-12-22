@@ -1,5 +1,7 @@
 # Fair Value Distribution: Public Protocol
 
+[简体中文](VALUE-DISTRIBUTION-PROTOCOL.zh-CN.md)
+
 **Rule interpretation body:** SingularityX
 
 This protocol explains how assessed long-term contributions enter a distribution boundary, form a confirmed value pool, receive reference allocations, and proceed through review and appeal. Public challenge bounties are separately administered under the applicable challenge statement and review rules and do not share the member long-term contribution pool.

@@ -12,4 +12,4 @@
 
 新一期开始前提交的问题及补充材料继续适用[原征集规则](open-research/archive-v11/README.zh-CN.md)。[原四项公开挑战](challenge-board/README.zh-CN.md)均已关闭。
 
-SX-CH-004 测评标准保留两篇参考文献的作者、标题和引用说明，移除了原文下载链接。研究要求、验收标准和历史结果均未调整。更新后的文件校验值见[校验记录](docs/challenge-source-integrity.md)。
+SX-CH-004 测评标准保留两篇参考文献的作者、标题和引用说明，移除了原文下载链接。历史题面新增语言切换和英文摘要。研究要求、验收标准和历史结果均未调整。更新后的文件校验值见[校验记录](docs/challenge-source-integrity.zh-CN.md)。

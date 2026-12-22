@@ -24,7 +24,7 @@ We congratulate the recognized contributors and thank all participants for explo
 
 The two recognized approaches address the central question from different angles: how uncertainty should propagate through multi-hop reasoning and when a chain should stop expanding. They offer useful directions for further research and engineering validation.
 
-`SX-CH-001` closed in full on December 18, 2026. Neither grade accepts new submissions or recognition applications. See the [archived challenge](../tasks/SX-CH-001-causal-chain-uncertainty.md) and [status page](../STATUS.md).
+`SX-CH-001` closed in full on December 18, 2026. Neither grade accepts new submissions or recognition applications. See the [archived challenge](../tasks/SX-CH-001-causal-chain-uncertainty.en.md) and [status page](../STATUS.md).
 
 For the Phase 2 Grade A update and current cumulative status, see the [cumulative results announcement](./SX-CH-001-results.md).
 

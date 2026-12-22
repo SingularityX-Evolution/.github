@@ -1,6 +1,8 @@
 # SX-CH-003｜从交易论文到真实回测的统一策略运行契约
 
-[← Back to Challenge Board](../README.md) ｜ [返回挑战列表](../README.zh-CN.md)
+[English](SX-CH-003-paper-strategy-runtime-contract.en.md)
+
+[返回挑战列表](../README.zh-CN.md)
 
 | 项目 | 内容 |
 |---|---|
@@ -158,4 +160,4 @@
 
 ---
 
-[← Back to Challenge Board](../README.md) ｜ [返回挑战列表](../README.zh-CN.md)
+[返回挑战列表](../README.zh-CN.md)

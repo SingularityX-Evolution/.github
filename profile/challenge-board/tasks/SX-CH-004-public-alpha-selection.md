@@ -1,6 +1,8 @@
 # SX-CH-004｜公开经典策略池稳健高夏普 Alpha 挖掘
 
-[← 返回挑战列表](../README.zh-CN.md) ｜ [查看英文挑战列表](../README.md) ｜ [查看 V2.0 测评标准](./SX-CH-004-evaluation-standard.md)
+[English](SX-CH-004-public-alpha-selection.en.md)
+
+[← 返回挑战列表](../README.zh-CN.md) ｜ [查看 V2.0 测评标准](./SX-CH-004-evaluation-standard.md)
 
 > V2.0 公开数据自主研究版
 

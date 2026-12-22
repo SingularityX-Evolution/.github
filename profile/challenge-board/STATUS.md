@@ -1,5 +1,7 @@
 # S / A Grade Status Table
 
+[简体中文](STATUS.zh-CN.md)
+
 > **All challenges closed as of December 18, 2026**
 >
 > Grade S for `SX-CH-001` and both grades for `SX-CH-004` are now closed. All four challenges have stopped accepting initial submissions, upgrades and new recognition applications. The original queue and response rules apply to complete materials received before each respective closure notice.

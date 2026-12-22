@@ -1,6 +1,8 @@
 # SX-CH-004｜测评标准
 
-[← 返回挑战四题面](./SX-CH-004-public-alpha-selection.md) ｜ [返回挑战列表](../README.zh-CN.md) ｜ [查看英文挑战列表](../README.md)
+[English](SX-CH-004-evaluation-standard.en.md)
+
+[← 返回挑战四题面](./SX-CH-004-public-alpha-selection.md) ｜ [返回挑战列表](../README.zh-CN.md)
 
 > V2.0 高级量化能力验证版
 

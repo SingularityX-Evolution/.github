@@ -1,5 +1,7 @@
 <div align="center">
 
+**English** · [简体中文](README.zh-CN.md)
+
 <img src="assets/singularityx-logo.png" alt="SingularityX Logo" width="160" />
 
 # SingularityX Evolution
@@ -12,49 +14,49 @@ SingularityX Evolution is dedicated to building intelligent decision systems cen
   <a href="mailto:join@singularityx.tech?subject=%5BJoin%20SingularityX%5D"><img alt="Apply to Join" src="https://img.shields.io/badge/Apply-to%20Join-7C3AED?style=for-the-badge" /></a>
 </p>
 
-**All rights of interpretation are reserved by SingularityX Evolution (零界演化).**
+**All rights of interpretation are reserved by SingularityX Evolution.**
 
-[Website](https://singularity-x.ai) | [Organization introduction](docs/organization-introductions.md) | [Open research questions](open-research/README.md) | [中文](README.zh-CN.md)
+[Website](https://singularity-x.ai) | [Organization introduction](docs/organization-introductions.md) | [Open research questions](open-research/README.md)
 
 </div>
 
 ---
 
-## Anyway 开放研究共建计划
+## Anyway Open Research Program
 
-零界演化征集尚未解决的金融量化问题。通过筛选后，我们将邀请你加入 Anyway 内测。你与主办方共同商定悬赏金额，在平台发布问题和验收标准，并担任主审。
+We invite unresolved questions in quantitative finance. If your submission passes screening, we will invite you to the Anyway beta. You and the organizer agree on an answer bounty. You publish the question and acceptance criteria on Anyway and lead the review.
 
-### 采纳等级与提问奖励
+### Acceptance levels and question awards
 
-主办方零界演化根据研究价值、前期探索证据和预期成果对研究决策的影响，综合评定采纳等级。所有问题适用同一套标准，任何类型的问题均可获得任一等级。
+SingularityX Evolution assigns an acceptance level based on research value, evidence from prior work and the likely impact on research decisions. Every type of question is eligible for all three levels.
 
-| 采纳等级 | 提问奖励 | 主办方评定依据 |
+| Acceptance level | Question award | Basis for the decision |
 |---|---:|---|
-| 一般采纳 | **1,000 Token 积分** | 已有探索能说明继续研究的价值，解答有助于明确下一步研究方向。 |
-| 重点采纳 | **2,000 Token 积分** | 已有证据表明解决该问题能消除重要障碍，直接影响研究方案的选择。 |
-| 特别采纳 | **5,000 Token 积分** | 充分证据表明解答有望改变关键研究结论，或显著提升研究成果的实际应用价值。 |
+| Standard | **1,000 Token credits** | Prior work shows why further research is worthwhile. An answer would clarify the next step. |
+| Priority | **2,000 Token credits** | Evidence shows that an answer would remove a significant obstacle and directly influence the choice of research approach. |
+| Exceptional | **5,000 Token credits** | Strong evidence suggests that an answer could change a key conclusion or substantially improve the practical value of the research. |
 
-发布前，主办方书面通知采纳等级和评定理由。问题在 Anyway 成功发布后，每题按对应等级发放一次积分。模型调用按市场价计费，1 积分可抵扣 1 元人民币的 Token 费用。
+We explain the level and our reasons in writing before publication. You receive one award when your question goes live on Anyway. Each credit covers CNY 1 of model token usage at market rates.
 
-**提问奖励、解答悬赏和平台共建费均由主办方零界演化全额承担，提问者无需出资或垫付。** 解答通过验收后，主办方另向参与共建的提问者支付平台共建费，**至少 1000 元**，直接以人民币发放。
+**SingularityX Evolution covers all question awards, answer bounties and platform contribution fees. Proposers pay nothing and never advance funds.** Once an answer passes review, the organizer pays the proposer a separate platform contribution fee of **at least CNY 1,000**, paid directly in RMB for maintaining the question, answering inquiries and reviewing submissions.
 
-### 如何投稿
+### Submit a question
 
-筛选时，我们会核对四项条件。问题有明确的研究价值，有前期探索记录，预期结果可验证，题面可获授权公开。
+We look for clear research value, evidence of prior work, a verifiable objective and permission to publish the question.
 
-现阶段仅接受邮件投稿。请将材料发至 [join@singularityx.tech](mailto:join@singularityx.tech?subject=%5BOpen%20Question%5D%20)，标题为 `[Open Question] 问题名称`。
+During the beta, send questions by email only to [join@singularityx.tech](mailto:join@singularityx.tech?subject=%5BOpen%20Question%5D%20) with the subject `[Open Question] Question title`.
 
-[计划详情与分项指南](open-research/README.zh-CN.md) · [邮件投稿模板](open-research/templates/question.zh-CN.md) · [完整规则与流程图](open-research/ANYWAY.zh-CN.md)
+[Program guide](open-research/README.md) · [Submission template](open-research/templates/question.md) · [Full rules and flowchart](open-research/ANYWAY.md)
 
-All four prior challenges are closed. [Challenge archive and results](challenge-board/README.md) · [English participation guide](open-research/README.md)
+All four previous challenges are closed. [Challenge archive and results](challenge-board/README.md)
 
 ---
 
 ## Cross the Threshold and Create the Future
 
-The story of SingularityX Evolution (零界演化) begins with Ray Kurzweil’s *The Singularity Is Nearer*. In the book, Kurzweil predicts that technological progress will accelerate exponentially and that, by 2045, AI and nanotechnology will enable humans to merge with machines, expanding our thinking capacity millions of times over. We stand at a threshold where the boundaries between the physical and digital worlds are dissolving.
+The story of SingularityX Evolution begins with Ray Kurzweil’s *The Singularity Is Nearer*. In the book, Kurzweil predicts that technological progress will accelerate exponentially and that, by 2045, AI and nanotechnology will enable humans to merge with machines, expanding our thinking capacity millions of times over. We stand at a threshold where the boundaries between the physical and digital worlds are dissolving.
 
-The name “零界” honors the moment of breaking through limits and crossing the technological singularity. “演化” expresses the idea that humanity need no longer be confined to natural biological evolution, but can actively pursue a profound transformation of mind and body.
+The name “SingularityX” honors the moment of breaking through limits and crossing the technological singularity. “Evolution” expresses the idea that humanity need no longer be confined to natural biological evolution, but can actively pursue a profound transformation of mind and body.
 
 Our mission is to help lead change during a transition in which converging technologies bring profound social disruption. We embrace the prospect of immense material abundance while taking on the moral responsibility to realize the potential of new technologies and reduce their risks. We strive to ensure that humanity’s journey toward the singularity is safe and successful, help unlock our boundless capacity for self-transformation, and lead the world across this threshold to create a future far beyond imagination.
 
@@ -168,5 +170,5 @@ Platform content, tasks, examples, models, code, backtests, and user work are fo
 - Membership applications: `join@singularityx.tech`, subject `[Join SingularityX] <Name or GitHub Username>`; include your name and valid contact details in the email body
 - Research questions: `join@singularityx.tech`, subject `[Open Question] <Question title>`; see the [question template](open-research/templates/question.md)
 - Privacy requests and compliance complaints: `join@singularityx.tech`
-- Interpretation rights: All rights of interpretation are reserved by SingularityX Evolution (零界演化).
+- Interpretation rights: All rights of interpretation are reserved by SingularityX Evolution.
 - Version: 4.0 (fourth edition) | Release date: October 28, 2026

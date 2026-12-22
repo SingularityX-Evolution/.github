@@ -1,5 +1,7 @@
 # Anyway 开放研究共建计划
 
+[English](ANYWAY.md)
+
 ```mermaid
 flowchart TD
     A[邮件提交研究问题] -->|通过筛选| B[受邀加入 Anyway 内测]

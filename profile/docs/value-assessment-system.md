@@ -1,5 +1,7 @@
 # Value Assessment: Public Framework
 
+[简体中文](value-assessment-system.zh-CN.md)
+
 **Rule interpretation body:** SingularityX
 
 This document explains how long-term contribution by SingularityX members is recorded, verified, assessed, attributed, reviewed, and audited. Public challenge bounties follow the applicable challenge statement and review rules. Long-term member assessment focuses on actual adoption, verifiable impact, risk discipline, durable reuse, and collaborative value.

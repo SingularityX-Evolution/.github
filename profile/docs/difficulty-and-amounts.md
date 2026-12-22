@@ -1,5 +1,7 @@
 # Difficulty Levels and Bounty Caps
 
+[简体中文](difficulty-and-amounts.zh-CN.md)
+
 > **All challenges closed as of December 18, 2026**
 >
 > Grade S for `SX-CH-001` and both grades for `SX-CH-004` are now closed. All four challenges have stopped accepting initial submissions, upgrades and new recognition applications. The original queue and response rules apply to complete materials received before each respective closure notice.
@@ -20,12 +22,12 @@ Each challenge is assigned one difficulty level, one grade closure rule, and one
 
 Challenges are listed by CNY bounty cap from low to high.
 
-| ID | Chinese title | Difficulty | CNY bounty cap | Closure status | Challenge page |
+| ID | Challenge title | Difficulty | CNY bounty cap | Closure status | Challenge page |
 |---|---|---:|---:|---:|---|
-| SX-CH-001 | 自建因果链多跳推理的不确定性无法量化 | Advanced | RMB 7,000 | Closed in full (2026-12-18) | `challenge-board/tasks/SX-CH-001-causal-chain-uncertainty.md` |
-| SX-CH-002 | 提升 Tardis 历史数据与 Binance 实时采集数据在四个永续合约上的一致性，并定位剩余行情与因子差异原因 | Hard | RMB 8,800 | Closed in full (2026-08-03) | `challenge-board/tasks/SX-CH-002-market-data-consistency.md` |
-| SX-CH-003 | 从交易论文到真实回测的统一策略运行契约 | Hard | RMB 9,500 | Closed in full (2026-10-28) | `challenge-board/tasks/SX-CH-003-paper-strategy-runtime-contract.md` |
-| SX-CH-004 | 公开经典策略池稳健高夏普 Alpha 挖掘 | Flagship | RMB 12,000 | Closed in full (2026-12-18) | `challenge-board/tasks/SX-CH-004-public-alpha-selection.md` |
+| SX-CH-001 | Quantifying uncertainty in multi-hop causal chains | Advanced | RMB 7,000 | Closed in full (2026-12-18) | `challenge-board/tasks/SX-CH-001-causal-chain-uncertainty.md` |
+| SX-CH-002 | Tardis and Binance market data consistency | Hard | RMB 8,800 | Closed in full (2026-08-03) | `challenge-board/tasks/SX-CH-002-market-data-consistency.md` |
+| SX-CH-003 | A common runtime contract for backtesting published strategies | Hard | RMB 9,500 | Closed in full (2026-10-28) | `challenge-board/tasks/SX-CH-003-paper-strategy-runtime-contract.md` |
+| SX-CH-004 | Robust alpha selection from a public strategy pool | Flagship | RMB 12,000 | Closed in full (2026-12-18) | `challenge-board/tasks/SX-CH-004-public-alpha-selection.md` |
 
 Actual bounty recognition depends on the submitted artifact, reproducibility result, review conclusion, contribution evidence, applicable agreements, compliance requirements, and the bounty review process.
 

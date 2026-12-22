@@ -1,6 +1,8 @@
 # SX-CH-002｜提升 Tardis 历史数据与 Binance 实时采集数据在四个永续合约上的一致性，并定位剩余行情与因子差异原因
 
-[← Back to Challenge Board](../README.md) ｜ [返回挑战列表](../README.zh-CN.md)
+[English](SX-CH-002-market-data-consistency.en.md)
+
+[返回挑战列表](../README.zh-CN.md)
 
 | 项目 | 内容 |
 |---|---|
@@ -220,4 +222,4 @@
 
 ---
 
-[← Back to Challenge Board](../README.md) ｜ [返回挑战列表](../README.zh-CN.md)
+[返回挑战列表](../README.zh-CN.md)

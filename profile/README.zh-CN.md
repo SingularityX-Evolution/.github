@@ -1,5 +1,7 @@
 <div align="center">
 
+[English](README.md) · **简体中文**
+
 <img src="assets/singularityx-logo.png" alt="SingularityX Logo" width="160" />
 
 # 零界演化
@@ -14,7 +16,7 @@
 
 **所有解释权归零界演化所有。**
 
-[官网](https://singularity-x.ai) ｜ [组织介绍](docs/organization-introductions.zh-CN.md) ｜ [公开问题征集](open-research/README.zh-CN.md) ｜ [English](README.md)
+[官网](https://singularity-x.ai) ｜ [组织介绍](docs/organization-introductions.zh-CN.md) ｜ [公开问题征集](open-research/README.zh-CN.md)
 
 </div>
 
@@ -143,7 +145,7 @@ S2E正以金融领域的小规模闭环测试检验协作、验证与回报机�
 | [隐私政策](docs/privacy-policy.zh-CN.md) | 信息收集、使用、公开、保存与权利 |
 | [重要法律与合规声明](docs/legal-notice-and-compliance.zh-CN.md) | 金融研究边界、风险与合规提示 |
 | [难度与奖金说明](docs/difficulty-and-amounts.zh-CN.md) | 难度、赏金上限和认定口径 |
-| [题面完整性校验](docs/challenge-source-integrity.md) | 题面文件哈希与校验方式 |
+| [题面完整性校验](docs/challenge-source-integrity.zh-CN.md) | 题面文件哈希与校验方式 |
 
 平台内容、任务、示例、模型、代码、回测和用户成果仅用于合法技术研究与工程验证，不构成投资建议、交易信号、收益承诺、资产管理或金融产品销售。
 

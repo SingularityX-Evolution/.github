@@ -1,31 +1,30 @@
 # Contributing
 
+[简体中文](CONTRIBUTING.zh-CN.md)
+
 **Rule interpretation body:** SingularityX
 
 Thanks for contributing to SingularityX Open Research Challenges.
 
-## Anyway 开放研究共建计划
+## Anyway Open Research Program
 
-新一期只通过邮件受理提问。通过筛选后，提问者受邀在 Anyway 发布问题和验收标准。发布成功后按采纳等级发放 Token 积分。各题解答须按公告提交。
+Submit new research questions by email only. Invited proposers publish questions and acceptance criteria on Anyway. Publication triggers an award based on the acceptance level. Follow each task notice for answers.
 
-[计划详情与分项指南](open-research/README.zh-CN.md) · [邮件投稿模板](open-research/templates/question.zh-CN.md) · [完整规则与流程图](open-research/ANYWAY.zh-CN.md)
+[Guide](open-research/README.md) · [Submission template](open-research/templates/question.md) · [Full rules](open-research/ANYWAY.md)
 
-New proposals are accepted by email only. See the [program rules](open-research/README.md).
-
-## Closed challenges / 已关闭挑战
+## Closed challenges
 
 All four challenges (`SX-CH-001` through `SX-CH-004`) are closed. We no longer accept initial submissions, upgrades or new recognition applications by email or pull request. See the [status page](challenge-board/STATUS.md).
 
-挑战一至四（`SX-CH-001` 至 `SX-CH-004`）均已关闭，不再通过邮件或 PR 受理首次提交、升级提交或新的认定申请。详见[状态页](challenge-board/STATUS.zh-CN.md)。下列历史规则仅供查阅，不适用于金融研究问题征集。
 
 <details>
-<summary>Archived submission rules for the four closed challenges / 四项已关闭挑战的原提交规则</summary>
+<summary>Archived submission rules for the four closed challenges</summary>
 
 ## Submission requirements
 
 **Mandatory contributor details:** The email body for both initial and upgraded submissions must include your real name, at least one valid contact method (a regularly checked email address, phone number, or WeChat ID), and the full URL of your own personal GitHub profile (`https://github.com/<username>`). A username alone, repository URL, organization profile, or another person's profile is insufficient. Missing information, invalid contact details, or a non-compliant profile URL makes the submission incomplete; formal review will not begin until the information is complete.
 
-Use the [English submission email template](docs/challenge-submission-template.md) or [中文提交邮件模板](docs/challenge-submission-template.zh-CN.md). The personal profile URL and submitted-code repository URL are separate fields; both initial and upgraded submissions must include the three personal details.
+Use the [English submission email template](docs/challenge-submission-template.md). The personal profile URL and submitted-code repository URL are separate fields; both initial and upgraded submissions must include the three personal details.
 
 Follow the selected challenge file. Depending on the challenge, a complete submission may require:
 
