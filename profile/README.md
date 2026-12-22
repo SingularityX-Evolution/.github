@@ -10,8 +10,6 @@ SingularityX Evolution is dedicated to building intelligent decision systems cen
 
 <p>
   <a href="mailto:join@singularityx.tech?subject=%5BJoin%20SingularityX%5D"><img alt="Apply to Join" src="https://img.shields.io/badge/Apply-to%20Join-7C3AED?style=for-the-badge" /></a>
-  <a href="challenge-board/README.md"><img alt="View challenge archive" src="https://img.shields.io/badge/View-Challenge%20Archive-0A66C2?style=for-the-badge" /></a>
-  <a href="challenge-board/results/SX-CH-001-results.md"><img alt="Recognition Results" src="https://img.shields.io/badge/View-Results-14B8A6?style=for-the-badge" /></a>
 </p>
 
 **All rights of interpretation are reserved by SingularityX Evolution (零界演化).**
@@ -19,6 +17,34 @@ SingularityX Evolution is dedicated to building intelligent decision systems cen
 [Website](https://singularity-x.ai) | [Organization introduction](docs/organization-introductions.md) | [Open research questions](open-research/README.md) | [中文](README.zh-CN.md)
 
 </div>
+
+---
+
+## Anyway 开放研究共建计划
+
+零界演化征集尚未解决的金融量化问题。通过筛选后，我们将邀请你加入 Anyway 内测。你与主办方共同商定悬赏金额，在平台发布问题和验收标准，并担任主审。
+
+### 提问奖励与认定标准
+
+| 问题档位 | 提问奖励 | 认定标准 |
+|---|---:|---|
+| 场景问题 | **1,000 Token 积分** | 聚焦一个具体场景，能指出现有方法的局限，并提出可验证的改进目标。 |
+| 共性问题 | **2,000 Token 积分** | 有证据表明多个场景存在同一难点，解决方法可跨场景复用。 |
+| 关键问题 | **5,000 Token 积分** | 有证据表明该难点制约多个研究方向，突破后有望推动重要方法创新。 |
+
+问题在 Anyway 成功发布后，每题按一档发放积分。模型调用按市场价计费，1 积分可抵扣 1 元人民币的 Token 费用。
+
+**提问奖励、解答悬赏和平台共建费均由主办方零界演化全额承担，提问者无需出资或垫付。** 解答通过验收后，主办方另向参与共建的提问者支付平台共建费，**至少 1000 元**，直接以人民币发放。
+
+### 如何投稿
+
+筛选时，我们会核对四项条件。问题有明确的研究价值，有前期探索记录，预期结果可验证，题面可获授权公开。
+
+现阶段仅接受邮件投稿。请将材料发至 [join@singularityx.tech](mailto:join@singularityx.tech?subject=%5BOpen%20Question%5D%20)，标题为 `[Open Question] 问题名称`。
+
+[计划详情与分项指南](open-research/README.zh-CN.md) · [邮件投稿模板](open-research/templates/question.zh-CN.md) · [完整规则与流程图](open-research/ANYWAY.zh-CN.md)
+
+All four prior challenges are closed. [Challenge archive and results](challenge-board/README.md) · [English participation guide](open-research/README.md)
 
 ---
 
@@ -76,79 +102,7 @@ Send a résumé, GitHub profile, representative project or research report. You 
 
 > Want to build with us? Email your materials to `join@singularityx.tech` with the subject: `[Join SingularityX] <Name or GitHub Username>`. Include your name and valid contact details in the email body.
 
-## Public challenge archive
 
-> **All challenges closed as of December 18, 2026**
->
-> Grade S for `SX-CH-001` and both grades for `SX-CH-004` are now closed. All four challenges have stopped accepting initial submissions, upgrades and new recognition applications. The original queue and response rules apply to complete materials received before each respective closure notice.
-
-| ID | Challenge | Bounty cap | Current grades | Entry |
-|---|---|---:|---|---|
-| SX-CH-001 | Multi-Hop Causal Chain Uncertainty Quantification | RMB 7,000 | Closed (Grade A paid) | [View closed challenge](challenge-board/tasks/SX-CH-001-causal-chain-uncertainty.md) |
-| SX-CH-002 | Tardis and Binance Market-Data Consistency | RMB 8,800 | Closed (S / A closed) | [View closed challenge](challenge-board/tasks/SX-CH-002-market-data-consistency.md) |
-| SX-CH-003 | Runtime Contract from Paper Strategy to Real Backtesting | RMB 9,500 | Closed (S / A closed) | [View closed challenge](challenge-board/tasks/SX-CH-003-paper-strategy-runtime-contract.md) |
-| SX-CH-004 | Robust High-Sharpe Alpha Mining from a Public Classic Strategy Pool | RMB 12,000 | Closed (S / A closed) | [View closed challenge](challenge-board/tasks/SX-CH-004-public-alpha-selection.md) |
-
-Bounty amounts are public caps for complete challenges, not guaranteed payments. Recognition depends on the challenge requirements, reproducibility results, review conclusions, contribution evidence, applicable agreements, and compliance requirements. Use the [status page](challenge-board/STATUS.md) as the authoritative entry point for grade changes.
-
-> **Challenge closure notice (2026-08-03):** `SX-CH-002` is closed in full. Neither Grade S nor Grade A accepts new submissions or recognition applications. Complete materials received before the closure notice will be handled under the existing queue and response rules.
-
-> **Challenge closure notice (2026-10-28):** `SX-CH-003` is closed in full. Neither Grade S nor Grade A accepts new submissions or recognition applications. Complete materials received before the closure notice will be handled under the existing queue and response rules.
-
-> **Challenge closure notice (2026-12-18):** `SX-CH-001` Grade S is now closed. The Grade A bounty was paid and Grade A closed on July 6, 2026. Neither grade accepts new submissions or recognition applications. Complete materials received before the respective grade closure notices will be handled under the existing queue and response rules.
-
-> **Challenge closure notice (2026-12-18):** `SX-CH-004` is closed in full. Neither Grade S nor Grade A accepts new submissions or recognition applications. Complete materials received before the closure notice will be handled under the existing queue and response rules.
-
-## Recognition results for existing public challenges
-
-We have received code submissions for multiple public challenges. After code review, reproducibility checks, and comprehensive assessment, only Challenge 1 (`SX-CH-001`) currently has submissions that meet the recognition standard; no submission for the other challenges has yet been recognized.
-
-Challenge 1 has completed two review phases:
-
-| Phase | Recognition | Current status |
-|---|---|---|
-| Phase 1 | One Grade B and one Grade C | Recognition and settlement completed |
-| Phase 2 | One Grade A | Recognition and settlement completed; Grade A closed |
-
-- [View the full results announcement](challenge-board/results/SX-CH-001-results.md)
-- [View the Phase 1 record](challenge-board/results/SX-CH-001-phase-1-results.md)
-
-Public results retain only anonymous IDs, recognized grades, bounty status, and anonymized summaries. Authorized GitHub profiles and code completed a one-week public display and are no longer publicly accessible.
-
-## Financial research questions and adoption awards
-
-> **All rights of interpretation for this platform’s question proposals, adoption awards and related activities are reserved by SingularityX Evolution (零界演化).** See the [platform terms](docs/user-agreement-challenge-rules-and-legal-statement.md) for the applicable scope.
-
-**At this stage, this question-submission program accepts only unresolved financial and quantitative research questions that participants have already thought through or investigated. It does not seek already solved problems or complete solutions.** Individuals, teams and organizations may participate without applying to join the organization. Proposals remain open with no registration fee.
-
-Explain why the question matters, what thinking or work you have undertaken, any interim findings, and what remains unresolved. Code, completed experiments and successful outcomes are not prerequisites. Specific reasoning, literature analysis, method comparisons and documented failures can support a proposal. Partial results serve only to explain the context and remaining difficulty.
-
-### Adoption and awards
-
-The platform assesses research value, prior thinking or investigation, remaining difficulties and suitability for an open challenge. On adoption, the question, award, contributors and disclosure scope are confirmed in a formal adoption notice. **The proposer receives a question award, and the adopted question is developed into a public challenge inviting solutions.** Payment of the question award does not depend on anyone successfully solving the subsequent challenge.
-
-| Question award, CNY before tax | Question-value criteria |
-|---|---|
-| 2,000 | A question with clear financial research or practical value, addressing a specific limitation and suitable for a well-defined public challenge |
-| 5,000 | A question addressing a representative or widespread bottleneck, with substantial potential to improve research methods, system capabilities or practical applications |
-| 10,000 | A question of exceptional research or practical importance, concerning a foundational, shared or frontier problem that can advance related research and methods |
-
-**Question awards are determined by the question’s research significance, practical value, importance, potential reach and value as a public challenge, not by solution progress or the completeness of results.** Prior thinking or investigation is a submission requirement that explains the basis of the question and its unresolved difficulty; time spent, code volume, experiment counts and the amount of completed work do not determine the award tier.
-
-The tier is confirmed in writing on adoption. The same question is not paid twice; submission or initial review is not adoption.
-
-### How to submit
-
-Use the [question template](open-research/templates/question.md) and email [join@singularityx.tech](mailto:join@singularityx.tech?subject=%5BOpen%20Question%5D) with subject `[Open Question] <Question title>`. Include your name or entity and valid contact details. If exploratory code is attached, also provide the responsible person’s real name and full personal GitHub profile URL.
-
-Questions suitable for public disclosure, with the necessary permissions, may use the repository Issues form “公开研究提问 / Research question”. Then email the Issue URL and contact information. Issues and attachments are public; send private contact details and confidential materials by email.
-
-Initial feedback is provided within 5 working days of complete materials. If more time is needed, the platform explains the reason and next feedback arrangements before the deadline. Awards are processed after formal adoption and verification of the required payment and tax information; payment arrangements are communicated by email. See the [question program rules](open-research/README.md) for the full process.
-
-- [Question rules and awards](open-research/README.md) · [Adopted questions and challenge publication records](open-research/STATUS.md)
-- [Question template](open-research/templates/question.md)
-
-**Scope:** This program currently accepts question proposals only, not standalone award applications for solutions, improvements or verification reports. A challenge developed from an adopted question will separately announce solution requirements, awards and open status.
 
 ## Value assessment and fair distribution
 
@@ -185,7 +139,7 @@ All compensation, bounties, profit sharing, equity, options, tokens, points, or 
 | Document | Scope |
 |---|---|
 | [Full User Agreement, Challenge Rules, and Legal Statement](docs/user-agreement-challenge-rules-and-legal-statement.md) | Participation, review, settlement, intellectual property, and disputes |
-| [Financial research questions and adoption awards](open-research/README.md) | Unresolved question proposals, review, question awards and challenge publication |
+| [Anyway open research program](open-research/README.md) | Proposals, model credits, answer bounties and reuse |
 | [Privacy Policy](docs/privacy-policy.md) | Information collection, use, disclosure, retention, and rights |
 | [Important Legal and Compliance Statement](docs/legal-notice-and-compliance.md) | Research boundaries, risk, and compliance notices |
 | [Difficulty and Bounty Amounts](docs/difficulty-and-amounts.md) | Difficulty levels, bounty caps, and recognition scope |
@@ -210,7 +164,6 @@ Platform content, tasks, examples, models, code, backtests, and user work are fo
 
 - Website: [singularity-x.ai](https://singularity-x.ai)
 - Membership applications: `join@singularityx.tech`, subject `[Join SingularityX] <Name or GitHub Username>`; include your name and valid contact details in the email body
-- All four public challenges are closed. See the [challenge status page](challenge-board/STATUS.md).
 - Research questions: `join@singularityx.tech`, subject `[Open Question] <Question title>`; see the [question template](open-research/templates/question.md)
 - Privacy requests and compliance complaints: `join@singularityx.tech`
 - Interpretation rights: All rights of interpretation are reserved by SingularityX Evolution (零界演化).

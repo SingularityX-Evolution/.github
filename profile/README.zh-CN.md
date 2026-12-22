@@ -10,8 +10,6 @@
 
 <p>
   <a href="mailto:join@singularityx.tech?subject=%5BJoin%20SingularityX%5D"><img alt="申请加入" src="https://img.shields.io/badge/申请-加入组织-7C3AED?style=for-the-badge" /></a>
-  <a href="challenge-board/README.zh-CN.md"><img alt="查看挑战存档" src="https://img.shields.io/badge/查看-挑战存档-0A66C2?style=for-the-badge" /></a>
-  <a href="challenge-board/results/SX-CH-001-results.zh-CN.md"><img alt="认定结果" src="https://img.shields.io/badge/查看-认定结果-14B8A6?style=for-the-badge" /></a>
 </p>
 
 **所有解释权归零界演化所有。**
@@ -19,6 +17,34 @@
 [官网](https://singularity-x.ai) ｜ [组织介绍](docs/organization-introductions.zh-CN.md) ｜ [公开问题征集](open-research/README.zh-CN.md) ｜ [English](README.md)
 
 </div>
+
+---
+
+## Anyway 开放研究共建计划
+
+零界演化征集尚未解决的金融量化问题。通过筛选后，我们将邀请你加入 Anyway 内测。你与主办方共同商定悬赏金额，在平台发布问题和验收标准，并担任主审。
+
+### 提问奖励与认定标准
+
+| 问题档位 | 提问奖励 | 认定标准 |
+|---|---:|---|
+| 场景问题 | **1,000 Token 积分** | 聚焦一个具体场景，能指出现有方法的局限，并提出可验证的改进目标。 |
+| 共性问题 | **2,000 Token 积分** | 有证据表明多个场景存在同一难点，解决方法可跨场景复用。 |
+| 关键问题 | **5,000 Token 积分** | 有证据表明该难点制约多个研究方向，突破后有望推动重要方法创新。 |
+
+问题在 Anyway 成功发布后，每题按一档发放积分。模型调用按市场价计费，1 积分可抵扣 1 元人民币的 Token 费用。
+
+**提问奖励、解答悬赏和平台共建费均由主办方零界演化全额承担，提问者无需出资或垫付。** 解答通过验收后，主办方另向参与共建的提问者支付平台共建费，**至少 1000 元**，直接以人民币发放。
+
+### 如何投稿
+
+筛选时，我们会核对四项条件。问题有明确的研究价值，有前期探索记录，预期结果可验证，题面可获授权公开。
+
+现阶段仅接受邮件投稿。请将材料发至 [join@singularityx.tech](mailto:join@singularityx.tech?subject=%5BOpen%20Question%5D%20)，标题为 `[Open Question] 问题名称`。
+
+[计划详情与分项指南](open-research/README.zh-CN.md) · [邮件投稿模板](open-research/templates/question.zh-CN.md) · [完整规则与流程图](open-research/ANYWAY.zh-CN.md)
+
+原四项公开挑战均已关闭，历史题面与结果见[公开挑战存档](challenge-board/README.zh-CN.md)。
 
 ---
 
@@ -76,80 +102,6 @@ S2E正以金融领域的小规模闭环测试检验协作、验证与回报机�
 
 > 想和我们一起建设？发送材料至 `join@singularityx.tech`，邮件标题使用：`[Join SingularityX] <姓名或 GitHub 用户名>`。邮件正文请注明本人姓名和有效联系方式。
 
-## 公开挑战存档
-
-> **全部挑战已关闭（2026-12-18）**
->
-> 挑战一（`SX-CH-001`）的 S 档和挑战四（`SX-CH-004`）的 S、A 两档已关闭。至此，四项挑战均不再接收首次提交、升级提交或新的认定申请。各挑战关闭公告前已完整送达的材料，按原有队列与回复规则处理。
-
-| 编号 | 挑战 | 赏金上限 | 当前档位 | 入口 |
-|---|---|---:|---|---|
-| SX-CH-001 | 因果链多跳推理不确定性量化 | 7,000 元 | 已关闭（A 档奖金已发放） | [查看已关闭题面](challenge-board/tasks/SX-CH-001-causal-chain-uncertainty.md) |
-| SX-CH-002 | Tardis 与 Binance 行情一致性 | 8,800 元 | 已关闭（S / A 均关闭） | [查看已关闭题面](challenge-board/tasks/SX-CH-002-market-data-consistency.md) |
-| SX-CH-003 | 论文策略到真实回测的运行契约 | 9,500 元 | 已关闭（S / A 均关闭） | [查看已关闭题面](challenge-board/tasks/SX-CH-003-paper-strategy-runtime-contract.md) |
-| SX-CH-004 | 公开经典策略池稳健高夏普 Alpha 挖掘 | 12,000 元 | 已关闭（S / A 均关闭） | [查看已关闭题面](challenge-board/tasks/SX-CH-004-public-alpha-selection.md) |
-
-赏金金额为完整挑战的公开上限，不是保证付款。认定以题面要求、复现结果、评审结论、贡献证据、适用协议和合规要求为准。档位变化以[状态页](challenge-board/STATUS.zh-CN.md)为唯一权威入口。
-
-> **挑战关闭公告（2026-08-03）：** `SX-CH-002` 已整体关闭，S、A 两档均不再接收新的提交或认定申请。关闭公告前已经完整送达的材料，按原有队列与回复规则处理。
-
-> **挑战关闭公告（2026-10-28）：** `SX-CH-003` 已整体关闭，S、A 两档均不再接收新的提交或认定申请。关闭公告前已经完整送达的材料，按原有队列与回复规则处理。
-
-> **挑战关闭公告（2026-12-18）：** `SX-CH-001` S 档已关闭。A 档奖金已于 2026-07-06 发放，A 档同时关闭。至此，S、A 两档均不再接收新的提交或认定申请。各档关闭公告前已经完整送达的材料，按原有队列与回复规则处理。
-
-> **挑战关闭公告（2026-12-18）：** `SX-CH-004` 已整体关闭，S、A 两档均不再接收新的提交或认定申请。关闭公告前已经完整送达的材料，按原有队列与回复规则处理。
-
-## 原有公开挑战认定结果
-
-我们已收到来自多个公开挑战的代码提交。经代码审查、复现核验与综合评估，目前只有任务一（`SX-CH-001`）有提交达到认定标准；其他挑战暂未有提交通过认定。
-
-任务一已完成两个阶段的审查：
-
-| 阶段 | 认定结果 | 当前状态 |
-|---|---|---|
-| 第一阶段 | B 档 1 项、C 档 1 项 | 已完成认定与结算 |
-| 第二阶段 | A 档 1 项 | 已完成认定与结算；A 档关闭 |
-
-- [查看完整结果通知](challenge-board/results/SX-CH-001-results.zh-CN.md)
-- [查看第一阶段记录](challenge-board/results/SX-CH-001-phase-1-results.zh-CN.md)
-
-公开结果仅保留匿名编号、认定档位、奖金状态和脱敏摘要。经授权展示的 GitHub 资料与代码已完成一周公示，当前不再提供公开入口。
-
-## 金融研究问题征集与采纳奖励
-
-> **本平台问题征集、采纳奖励及相关活动的所有解释权归零界演化所有。** 具体适用范围见[平台用户协议](docs/user-agreement-challenge-rules-and-legal-statement.zh-CN.md)。
-
-**本问题征集栏目现阶段仅征集参与者经过思考或实际探索、仍未解决的金融量化研究问题，不征集已经解决的问题或完整解决方案。** 个人、团队及机构均可参加，无需先申请加入组织，不收报名费，长期受理。
-
-提交时，请说明问题为什么值得研究、已经进行过哪些思考或尝试、有哪些阶段性发现，以及目前仍未解决的困难。不要求已有代码、完成实验或取得成功；具体的思考过程、资料分析、方法比较及失败记录均可作为前期探索材料。已有局部成果仅用于说明问题背景和剩余困难。
-
-### 采纳与奖励
-
-平台评审问题的研究价值、前期思考或探索、剩余难点及转化为公开挑战的可行性。采纳时确认问题内容、奖金、贡献人及公开范围，向提出者发出正式采纳通知，**发放提问奖金，并将采纳的问题整理为公开挑战，对外邀请解答。** 提问奖金不以后续是否有人成功解决问题为条件。
-
-| 提问奖金（人民币税前） | 题目价值评定依据 |
-|---|---|
-| 2,000 元 | 问题具有明确的金融研究或应用价值，针对具体场景中的实际不足，适合形成边界清晰的公开挑战 |
-| 5,000 元 | 问题涉及具有代表性或普遍性的关键瓶颈，对研究方法、系统能力或实际应用具有较大改进价值 |
-| 10,000 元 | 问题具有突出的研究意义或应用价值，涉及重要基础性、共性或前沿难题，能够推动相关研究与方法创新 |
-
-**提问奖金根据题目本身的研究意义、应用价值、重要程度、影响范围及公开挑战价值综合评定，不根据解题进度或成果完成度分档。** 前期思考或探索用于说明问题依据和未解困难，是提交要求；不以投入时长、代码数量、实验数量或已完成结果的多少确定奖金。
-
-采纳时书面确认具体档位。同一问题不重复计奖；提交或初评不代表已经采纳。
-
-### 如何提交
-
-使用[问题提交模板](open-research/templates/question.zh-CN.md)，发送至 [join@singularityx.tech](mailto:join@singularityx.tech?subject=%5BOpen%20Question%5D)，标题为 `[Open Question] <问题名称>`。正文附姓名或主体名称及有效联系方式；如附探索代码，另附责任人真实姓名及本人 GitHub 个人主页完整链接。
-
-适宜公开且有权披露的问题，也可通过仓库 Issues 的“公开研究提问 / Research question”表单提交，再以邮件发送 Issue 链接及联系信息。公开 Issue 及附件对外可见，私人联系方式和保密材料应通过邮箱提交。
-
-材料齐全后 5 个工作日内反馈初评；需延长评审的，在期限届满前说明原因及后续反馈安排。奖金在正式采纳并完成必要的收款及税务信息核验后办理，具体支付安排通过邮件通知。完整流程见[问题征集规则](open-research/README.zh-CN.md)。
-
-- [问题征集规则与奖金](open-research/README.zh-CN.md) · [已采纳问题与挑战发布记录](open-research/STATUS.zh-CN.md)
-- [问题提交模板](open-research/templates/question.zh-CN.md)
-
-**参与范围：** 本栏目当前只受理问题提案，不受理独立的解答、改进成果或验证报告奖励申请。采纳问题形成的挑战，在正式任务公告中另行明确解答要求、奖励及开放状态。
-
 ## 价值评估与公平分配
 
 我们希望组织中的长期贡献建立在可核实的证据和真实采用结果上，而不是由职位、表达能力、投入时长或单次结果决定。研究、数据、工程、验证、风险控制、文档、公共工具和协作支持都可以形成有效贡献；评估既关注个人完成了什么，也关注不同环节如何共同产生结果。
@@ -185,7 +137,7 @@ S2E正以金融领域的小规模闭环测试检验协作、验证与回报机�
 | 文档 | 内容 |
 |---|---|
 | [完整用户协议、挑战规则与法律声明](docs/user-agreement-challenge-rules-and-legal-statement.zh-CN.md) | 参与、评审、结算、知识产权与争议规则 |
-| [金融研究问题征集与采纳奖励规则](open-research/README.zh-CN.md) | 未解决问题的提交、评审、提问奖金及挑战发布安排 |
+| [Anyway 开放研究共建计划](open-research/README.zh-CN.md) | 问题筛选、Token 积分、解答悬赏与成果复用 |
 | [隐私政策](docs/privacy-policy.zh-CN.md) | 信息收集、使用、公开、保存与权利 |
 | [重要法律与合规声明](docs/legal-notice-and-compliance.zh-CN.md) | 金融研究边界、风险与合规提示 |
 | [难度与奖金说明](docs/difficulty-and-amounts.zh-CN.md) | 难度、赏金上限和认定口径 |
@@ -210,7 +162,6 @@ S2E正以金融领域的小规模闭环测试检验协作、验证与回报机�
 
 - 官网：[singularity-x.ai](https://singularity-x.ai)
 - 组织申请：`join@singularityx.tech`，标题使用 `[Join SingularityX] <姓名或 GitHub 用户名>`；正文注明本人姓名和有效联系方式
-- 四项公开挑战均已关闭，详见[挑战状态页](challenge-board/STATUS.zh-CN.md)。
 - 公开提问：`join@singularityx.tech`，标题使用 `[Open Question] <问题名称>`；提交内容见[问题模板](open-research/templates/question.zh-CN.md)
 - 隐私请求与合规投诉：`join@singularityx.tech`
 - 解释权声明：所有解释权归零界演化所有。

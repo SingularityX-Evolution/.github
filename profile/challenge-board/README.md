@@ -4,7 +4,7 @@
 >
 > Grade S for `SX-CH-001` and both grades for `SX-CH-004` are now closed. All four challenges have stopped accepting initial submissions, upgrades and new recognition applications. The original queue and response rules apply to complete materials received before each respective closure notice.
 
-> **Scope:** This page covers `SX-CH-001` through `SX-CH-004`. The financial research question program currently accepts only unresolved questions supported by prior thinking or investigation. Adoption leads to a question award and a public challenge; see the [question rules](../open-research/README.md) and [adoption and publication records](../open-research/STATUS.md).
+> **Scope:** This page covers `SX-CH-001` through `SX-CH-004`. The financial research question program currently accepts only unresolved questions supported by prior thinking or investigation. New-cycle publication on Anyway triggers model credits and a GitHub listing; see the [question rules](../open-research/README.md) and [adoption and publication records](../open-research/STATUS.md).
 
 **Rule interpretation body:** SingularityX
 

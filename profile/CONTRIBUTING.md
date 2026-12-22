@@ -4,11 +4,13 @@
 
 Thanks for contributing to SingularityX Open Research Challenges.
 
-## Financial research question proposals / 金融研究问题征集
+## Anyway 开放研究共建计划
 
-The [question program](open-research/README.md) currently accepts unresolved financial research questions that proposers have already thought through or investigated. Use the [question template](open-research/templates/question.md), describing prior reasoning or attempts and the remaining difficulty. It does not accept already solved problems or complete solutions. Awards reflect the question’s value, not solution progress. Formal adoption confirms a question award; the platform pays the proposer and develops the question into a public challenge. Solutions to that challenge open separately through its announcement. Send proposals to `join@singularityx.tech` with subject `[Open Question] <Question title>`.
+新一期只通过邮件受理提问。通过筛选后，提问者受邀在 Anyway 发布问题和验收标准。发布成功后按档发放 Token 积分。各题解答须按公告提交。
 
-本阶段仅征集经过思考或探索、仍未解决的金融问题，不接收已经解决的问题或完整解决方案。按[问题征集规则](open-research/README.zh-CN.md)及[问题模板](open-research/templates/question.zh-CN.md)提交；奖金按题目价值评定，不按解题进度分档；采纳后向提出者发放奖金，并转为公开挑战。可持续补充问题思考及探索材料，私人联系信息通过邮件提供。
+[计划详情与分项指南](open-research/README.zh-CN.md) · [邮件投稿模板](open-research/templates/question.zh-CN.md) · [完整规则与流程图](open-research/ANYWAY.zh-CN.md)
+
+New proposals are accepted by email only. See the [program rules](open-research/README.md).
 
 ## Closed challenges / 已关闭挑战
 

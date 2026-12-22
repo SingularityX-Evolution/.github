@@ -314,13 +314,9 @@ F1 后从下一个可交易决策时点开始，观察至少 60 个主市场有�
 
 Bailey、Borwein、López de Prado、Zhu，*The Probability of Backtest Overfitting*。该文支持以下判断：公开历史可能包含研究者先验，多重搜索会带来选择偏差，候选结果矩阵可用于相关诊断。该文不保证任何公开策略池都存在可交易 Alpha，也不为本题的特定收益门槛背书。
 
-[查看论文原文](https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf)
-
 ### R2 修正后的夏普比率
 
 Bailey、López de Prado，*The Deflated Sharpe Ratio*。该文支持在 Sharpe 评价中纳入试验数量、收益非正态性和样本长度等因素。DSR 通过不能取代真实交易建模和前瞻证据。
-
-[查看论文原文](https://www.davidhbailey.com/dhbpapers/deflated-sharpe.pdf)
 
 参考资料核阅日期为 2026 年 9 月 17 日。具体交易制度、费率和数据许可须由挑战者针对其 Profile 引用当时生效的公开正式资料，并由评审重新核验。本标准不设定适用于所有市场的统一税率或交易规则。
 

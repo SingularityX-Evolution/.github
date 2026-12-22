@@ -2,4 +2,4 @@
 b7f255abd68535f1107d381a407ee3bd15ee397fb9bdbf57493b47b92ea18494  tasks/SX-CH-002-market-data-consistency.md
 178a19057b1f5e10379c6e598501c453489f0840172c9af1571aba6989195637  tasks/SX-CH-003-paper-strategy-runtime-contract.md
 c521e0cff94fd4142b5039c271d50169cdcebb80491b9fc8c7a0e56e62ad69dc  tasks/SX-CH-004-public-alpha-selection.md
-0ac12583754c2237c4eea063ea1221e1f73f19c63967e45313de8a11fdf5bb4d  tasks/SX-CH-004-evaluation-standard.md
+c8bc588b61dae90d5435536d3d74e4511e831e8c61fbb16161db2a5e151127ce  tasks/SX-CH-004-evaluation-standard.md

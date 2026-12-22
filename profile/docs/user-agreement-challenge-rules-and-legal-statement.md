@@ -4,7 +4,7 @@
 
 [中文版本](user-agreement-challenge-rules-and-legal-statement.zh-CN.md) | [Privacy Policy](privacy-policy.md)
 
-> **Question program scope:** The financial research question call currently accepts only unresolved questions with prior thinking or investigation under its [specific rules](../open-research/README.md). Already solved problems, complete solutions and standalone work-award applications are outside this stage. Adoption leads to a question award and a public challenge. Adoption, award assessment, payment arrangements, disclosure permissions, reconsideration and rule changes follow those specific rules; other matters continue under this agreement.
+> **Question program scope:** The financial research question call currently accepts only unresolved questions with prior thinking or investigation under its [specific rules](../open-research/README.md). Already solved problems, complete solutions and standalone work-award applications are outside this stage. New-cycle publication on Anyway triggers model credits and a public challenge. Adoption, award assessment, payment arrangements, disclosure permissions, reconsideration and rule changes follow those specific rules; other matters continue under this agreement.
 
 ## 1. Important Notice and Scope
 
