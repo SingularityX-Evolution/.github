@@ -7,7 +7,7 @@
 | 参与环节 | 详细内容 |
 |---|---|
 | [投稿与筛选](guide/submission.zh-CN.md) | 提交目标、材料要求、四项筛选条件与内测邀请 |
-| [奖励与悬赏定价](guide/funding.zh-CN.md) | 提问积分档位、解答悬赏金额与出资安排 |
+| [奖励与悬赏定价](guide/funding.zh-CN.md) | 采纳等级、提问奖励、解答悬赏金额与出资安排 |
 | [在 Anyway 发布问题](guide/publication.zh-CN.md) | 公开题面、验收标准与 GitHub 收录 |
 | [验收与费用结算](guide/review.zh-CN.md) | 主审职责、复核、解答悬赏与平台共建费 |
 | [成果复用与贡献分配](guide/reuse.zh-CN.md) | 基础贡献值、复用证据与新成员分配权限 |

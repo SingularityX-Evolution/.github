@@ -6,7 +6,7 @@ Thanks for contributing to SingularityX Open Research Challenges.
 
 ## Anyway 开放研究共建计划
 
-新一期只通过邮件受理提问。通过筛选后，提问者受邀在 Anyway 发布问题和验收标准。发布成功后按档发放 Token 积分。各题解答须按公告提交。
+新一期只通过邮件受理提问。通过筛选后，提问者受邀在 Anyway 发布问题和验收标准。发布成功后按采纳等级发放 Token 积分。各题解答须按公告提交。
 
 [计划详情与分项指南](open-research/README.zh-CN.md) · [邮件投稿模板](open-research/templates/question.zh-CN.md) · [完整规则与流程图](open-research/ANYWAY.zh-CN.md)
 

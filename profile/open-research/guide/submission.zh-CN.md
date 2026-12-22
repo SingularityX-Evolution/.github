@@ -19,7 +19,7 @@
 
 Anyway 正在内测。请复制[研究问题提交模板](../templates/question.zh-CN.md)，填写后发至 [join@singularityx.tech](mailto:join@singularityx.tech?subject=%5BOpen%20Question%5D%20)，邮件标题为 `[Open Question] 问题名称`。
 
-材料齐全后，我们将在 5 个工作日内反馈初评意见。通过筛选后，我们将邀请你加入 Anyway，与主办方确认提问奖励档位和解答悬赏金额。积分在问题正式发布后发放。
+材料齐全后，我们将在 5 个工作日内反馈初评意见。通过筛选后，我们将邀请你加入 Anyway。主办方评定[采纳等级](funding.zh-CN.md)，并书面告知你评定理由和对应积分。解答悬赏金额由你与主办方另行商定。积分在问题正式发布后发放。
 
 如附代码，请在邮件中提供责任人真实姓名、联系方式和本人 GitHub 主页链接。使用 AI 或 Agent 时，请说明使用范围和人工核验情况。请勿提交账户凭证、内幕信息、客户数据或无权披露的材料。
 
